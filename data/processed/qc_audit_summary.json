@@ -1,0 +1,129 @@
+{
+  "generated_at_utc": "2026-12-24T10:25:43.302859+00:00",
+  "deduplication": {
+    "total_raw_records": 3600,
+    "unique_nct_ids": 3508,
+    "missing_nct_id_records": 0,
+    "within_area_duplicates": {},
+    "cross_area_duplicate_nct_ids": 92,
+    "cross_area_sample_nct_ids": [
+      "NCT00002751",
+      "NCT00002759",
+      "NCT00002876",
+      "NCT00005955",
+      "NCT00006358",
+      "NCT00016991",
+      "NCT00023634",
+      "NCT00031967",
+      "NCT00033280",
+      "NCT00047320"
+    ]
+  },
+  "unique_studies_by_area_tag": {
+    "neurology": 1708,
+    "neurology+oncology": 92,
+    "oncology": 1708
+  },
+  "unique_studies_by_status": {
+    "COMPLETED": 2674,
+    "TERMINATED": 636,
+    "WITHDRAWN": 198
+  },
+  "enrollment_info_types": {
+    "ACTUAL": 3109,
+    "ESTIMATED": 181,
+    "MISSING": 85,
+    "UNSPECIFIED": 133
+  },
+  "missingness": {
+    "enrollmentInfo": {
+      "missing_count": 85,
+      "denominator": 3508,
+      "missing_pct": 2.42
+    },
+    "phases": {
+      "missing_count": 0,
+      "denominator": 3508,
+      "missing_pct": 0.0
+    },
+    "locations": {
+      "missing_count": 235,
+      "denominator": 3508,
+      "missing_pct": 6.7
+    },
+    "eligibilityCriteria": {
+      "missing_count": 1,
+      "denominator": 3508,
+      "missing_pct": 0.03
+    },
+    "startDate": {
+      "missing_count": 29,
+      "denominator": 3508,
+      "missing_pct": 0.83
+    },
+    "completionDate": {
+      "missing_count": 162,
+      "denominator": 3508,
+      "missing_pct": 4.62
+    },
+    "whyStopped_all_trials": {
+      "missing_count": 2774,
+      "denominator": 3508,
+      "missing_pct": 79.08
+    },
+    "whyStopped_stopped_trials_only": {
+      "missing_count": 100,
+      "denominator": 834,
+      "missing_pct": 11.99
+    }
+  },
+  "stopped_trials_summary": {
+    "total_stopped_trials": 834,
+    "with_why_stopped_text": 734,
+    "missing_why_stopped_text": 100,
+    "recruitment_keyword_matches": 310,
+    "recruitment_keyword_share_of_stated_reasons_pct": 42.23,
+    "top_why_stopped_reasons": [
+      {
+        "reason": "Sponsor decision",
+        "count": 11
+      },
+      {
+        "reason": "Slow accrual",
+        "count": 7
+      },
+      {
+        "reason": "low accrual",
+        "count": 7
+      },
+      {
+        "reason": "Poor accrual",
+        "count": 6
+      },
+      {
+        "reason": "Slow Accrual",
+        "count": 6
+      },
+      {
+        "reason": "Business objectives have changed",
+        "count": 5
+      },
+      {
+        "reason": "Low accrual",
+        "count": 5
+      },
+      {
+        "reason": "Sponsor Decision",
+        "count": 5
+      },
+      {
+        "reason": "Administratively complete.",
+        "count": 4
+      },
+      {
+        "reason": "Business decision",
+        "count": 4
+      }
+    ]
+  }
+}
