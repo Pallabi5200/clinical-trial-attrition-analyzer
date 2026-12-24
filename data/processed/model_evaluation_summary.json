@@ -1,0 +1,344 @@
+{
+  "generated_at_utc": "2026-12-24T12:03:30.266519+00:00",
+  "dataset": {
+    "total_trials": 3508,
+    "train_trials": 2806,
+    "test_trials": 702,
+    "positive_class_rate": 0.2377,
+    "prelaunch_features_used": [
+      "primary_phase",
+      "sponsor_class",
+      "therapeutic_area",
+      "eligibility_sex",
+      "site_count",
+      "country_count",
+      "has_missing_locations",
+      "intervention_count",
+      "condition_count",
+      "healthy_volunteers",
+      "inclusion_count",
+      "exclusion_count",
+      "total_criteria_count",
+      "exclusion_ratio",
+      "eligibility_char_len",
+      "has_biomarker_req"
+    ],
+    "forbidden_leaky_columns_excluded": [
+      "completion_date",
+      "enrollment_count",
+      "enrollment_type",
+      "is_early_attrition",
+      "is_recruitment_stopped",
+      "overall_status",
+      "why_stopped"
+    ]
+  },
+  "cv_config": {
+    "strategy": "StratifiedKFold",
+    "n_splits": 5,
+    "scoring": "roc_auc"
+  },
+  "champion_model": "random_forest",
+  "models": {
+    "logistic_regression": {
+      "best_params": {
+        "clf__alpha": 100.0
+      },
+      "cv_roc_auc_mean": 0.6191,
+      "test_roc_auc": 0.6183,
+      "test_pr_auc": 0.3866,
+      "test_precision_at_0_5": 0.3039,
+      "test_recall_at_0_5": 0.5569,
+      "test_f1_at_0_5": 0.3932,
+      "permutation_importance_roc_auc": [
+        {
+          "feature": "has_missing_locations",
+          "mean_drop": 0.0231,
+          "std": 0.0088
+        },
+        {
+          "feature": "therapeutic_area",
+          "mean_drop": 0.0124,
+          "std": 0.005
+        },
+        {
+          "feature": "healthy_volunteers",
+          "mean_drop": 0.012,
+          "std": 0.0106
+        },
+        {
+          "feature": "sponsor_class",
+          "mean_drop": 0.0101,
+          "std": 0.0064
+        },
+        {
+          "feature": "eligibility_char_len",
+          "mean_drop": 0.0056,
+          "std": 0.0064
+        },
+        {
+          "feature": "site_count",
+          "mean_drop": 0.0042,
+          "std": 0.0077
+        },
+        {
+          "feature": "primary_phase",
+          "mean_drop": 0.0031,
+          "std": 0.0022
+        },
+        {
+          "feature": "eligibility_sex",
+          "mean_drop": 0.0008,
+          "std": 0.0004
+        },
+        {
+          "feature": "inclusion_count",
+          "mean_drop": 0.0007,
+          "std": 0.0006
+        },
+        {
+          "feature": "exclusion_count",
+          "mean_drop": 0.0003,
+          "std": 0.0079
+        },
+        {
+          "feature": "exclusion_ratio",
+          "mean_drop": 0.0,
+          "std": 0.0
+        },
+        {
+          "feature": "condition_count",
+          "mean_drop": 0.0,
+          "std": 0.0
+        },
+        {
+          "feature": "total_criteria_count",
+          "mean_drop": -0.0016,
+          "std": 0.0034
+        },
+        {
+          "feature": "intervention_count",
+          "mean_drop": -0.0019,
+          "std": 0.0027
+        },
+        {
+          "feature": "has_biomarker_req",
+          "mean_drop": -0.0023,
+          "std": 0.0064
+        },
+        {
+          "feature": "country_count",
+          "mean_drop": -0.0025,
+          "std": 0.0041
+        }
+      ],
+      "native_feature_importance": [
+        {
+          "feature": "num__has_missing_locations",
+          "coefficient": 0.2053,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "cat__sponsor_class_OTHER",
+          "coefficient": 0.1731,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "num__healthy_volunteers",
+          "coefficient": -0.1631,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "num__site_count",
+          "coefficient": -0.1601,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "cat__therapeutic_area_neurology",
+          "coefficient": -0.146,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "num__eligibility_char_len",
+          "coefficient": 0.1076,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "cat__therapeutic_area_oncology",
+          "coefficient": 0.1041,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "cat__sponsor_class_NIH",
+          "coefficient": -0.0913,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "num__has_biomarker_req",
+          "coefficient": 0.0834,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "num__exclusion_count",
+          "coefficient": 0.0829,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "num__country_count",
+          "coefficient": 0.0747,
+          "direction": "increases_risk"
+        },
+        {
+          "feature": "cat__primary_phase_PHASE1",
+          "coefficient": -0.0486,
+          "direction": "decreases_risk"
+        }
+      ]
+    },
+    "random_forest": {
+      "best_params": {
+        "clf__max_depth": 10,
+        "clf__min_samples_leaf": 15,
+        "clf__n_estimators": 150
+      },
+      "cv_roc_auc_mean": 0.6321,
+      "test_roc_auc": 0.654,
+      "test_pr_auc": 0.4012,
+      "test_precision_at_0_5": 0.332,
+      "test_recall_at_0_5": 0.497,
+      "test_f1_at_0_5": 0.3981,
+      "permutation_importance_roc_auc": [
+        {
+          "feature": "sponsor_class",
+          "mean_drop": 0.0218,
+          "std": 0.003
+        },
+        {
+          "feature": "eligibility_char_len",
+          "mean_drop": 0.0176,
+          "std": 0.0069
+        },
+        {
+          "feature": "therapeutic_area",
+          "mean_drop": 0.0152,
+          "std": 0.0067
+        },
+        {
+          "feature": "inclusion_count",
+          "mean_drop": 0.0152,
+          "std": 0.0065
+        },
+        {
+          "feature": "country_count",
+          "mean_drop": 0.0114,
+          "std": 0.003
+        },
+        {
+          "feature": "exclusion_count",
+          "mean_drop": 0.0093,
+          "std": 0.0031
+        },
+        {
+          "feature": "site_count",
+          "mean_drop": 0.0087,
+          "std": 0.0052
+        },
+        {
+          "feature": "exclusion_ratio",
+          "mean_drop": 0.0067,
+          "std": 0.004
+        },
+        {
+          "feature": "healthy_volunteers",
+          "mean_drop": 0.004,
+          "std": 0.0042
+        },
+        {
+          "feature": "condition_count",
+          "mean_drop": 0.0039,
+          "std": 0.0028
+        },
+        {
+          "feature": "has_missing_locations",
+          "mean_drop": 0.0031,
+          "std": 0.0022
+        },
+        {
+          "feature": "total_criteria_count",
+          "mean_drop": 0.0009,
+          "std": 0.0046
+        },
+        {
+          "feature": "primary_phase",
+          "mean_drop": 0.0003,
+          "std": 0.0054
+        },
+        {
+          "feature": "has_biomarker_req",
+          "mean_drop": -0.0006,
+          "std": 0.0021
+        },
+        {
+          "feature": "intervention_count",
+          "mean_drop": -0.0017,
+          "std": 0.0027
+        },
+        {
+          "feature": "eligibility_sex",
+          "mean_drop": -0.0023,
+          "std": 0.002
+        }
+      ],
+      "native_feature_importance": [
+        {
+          "feature": "num__eligibility_char_len",
+          "gini_importance": 0.1526
+        },
+        {
+          "feature": "num__inclusion_count",
+          "gini_importance": 0.1223
+        },
+        {
+          "feature": "num__exclusion_ratio",
+          "gini_importance": 0.1022
+        },
+        {
+          "feature": "num__total_criteria_count",
+          "gini_importance": 0.0993
+        },
+        {
+          "feature": "num__exclusion_count",
+          "gini_importance": 0.0884
+        },
+        {
+          "feature": "num__site_count",
+          "gini_importance": 0.0777
+        },
+        {
+          "feature": "num__country_count",
+          "gini_importance": 0.0474
+        },
+        {
+          "feature": "cat__therapeutic_area_neurology",
+          "gini_importance": 0.0419
+        },
+        {
+          "feature": "num__intervention_count",
+          "gini_importance": 0.0386
+        },
+        {
+          "feature": "cat__sponsor_class_OTHER",
+          "gini_importance": 0.038
+        },
+        {
+          "feature": "num__condition_count",
+          "gini_importance": 0.0284
+        },
+        {
+          "feature": "num__has_biomarker_req",
+          "gini_importance": 0.025
+        }
+      ]
+    }
+  }
+}

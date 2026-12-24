@@ -17,10 +17,11 @@ clinical-trial-attrition-analyzer/
 │   ├── config.py            # Shared paths, API constants, MeSH query settings
 │   ├── fetch_trials.py      # Phase 1: API v2 pagination & local JSON caching
 │   ├── qc_audit.py          # Phase 1: Data Quality (QC) audit & whyStopped analysis
-│   └── load_db.py           # Phase 2: 3NF SQLite ETL loader & analytics SQL runner
+│   ├── load_db.py           # Phase 2: 3NF SQLite ETL loader & analytics SQL runner
+│   └── model_attrition.py   # Phase 3: Eligibility regex & leakage-free ML classifier
 ├── data/
 │   ├── raw/                 # Cached raw JSON pages (gitignored)
-│   ├── processed/           # Structured QC audit JSON & clean analytical exports
+│   ├── processed/           # QC audit JSON, ML metrics JSON & risk predictions CSV
 │   └── clinical_trials.db   # Phase 2: 3NF SQLite database (gitignored)
 ├── sql/
 │   ├── schema.sql           # Phase 2: 3NF relational schema & indexes
@@ -28,7 +29,8 @@ clinical-trial-attrition-analyzer/
 ├── tests/
 │   ├── __init__.py
 │   ├── test_phase1.py       # Unit tests for ingestion, caching, dedup & QC audit
-│   └── test_phase2.py       # Unit tests for 3NF schema, FK integrity & SQL analytics
+│   ├── test_phase2.py       # Unit tests for 3NF schema, FK integrity & SQL analytics
+│   └── test_pipeline.py     # Unit tests for eligibility regex, leakage & ML pipeline
 └── app/                     # Phase 4: Streamlit + Plotly dashboard
 ```
 
@@ -129,3 +131,36 @@ python -m src.load_db
 3. **Phase II / Transition "Valley of Death":**
    - In Oncology, `PHASE1/PHASE2` (**33.99%**), `PHASE2/PHASE3` (**31.25%**), and `PHASE2` (**29.84%**) rank highest in early attrition.
    - In `neurology+oncology` (CNS/brain tumor overlap), **85.71%** of stopped `PHASE2` trials cite recruitment bottlenecks.
+
+---
+
+## Phase 3: Eligibility Regex Parsing & Leakage-Free ML Classifier (Completed)
+
+### PowerShell Run Commands (Windows 11)
+
+```powershell
+# 1. Run all unit tests (Phase 1 + Phase 2 + Phase 3 regex, leakage & ML pipeline)
+python -m unittest discover -s tests -v
+
+# 2. Train & compare Logistic Regression vs. Random Forest (5-fold stratified GridSearchCV)
+python -m src.model_attrition
+```
+
+### Strict Data Leakage Prevention
+- **Allowed Pre-Launch Features (16):** `primary_phase`, `sponsor_class`, `therapeutic_area`, `eligibility_sex`, `site_count`, `country_count`, `has_missing_locations`, `intervention_count`, `condition_count`, `healthy_volunteers`, plus regex-parsed eligibility complexity (`inclusion_count`, `exclusion_count`, `total_criteria_count`, `exclusion_ratio`, `eligibility_char_len`, `has_biomarker_req`).
+- **Explicitly Blocked Post-Hoc Columns:** `why_stopped`, `is_recruitment_stopped`, `completion_date`, `overall_status`, `enrollment_count`, `enrollment_type` (verified at runtime by `assert_no_data_leakage()` and unit-tested in `tests/test_pipeline.py`).
+- All imputers, scalers, and one-hot encoders run inside `scikit-learn` `Pipeline` objects so preprocessing is fit strictly inside each CV training fold.
+
+### Key Phase 3 ML Findings (3,508 Trials | 80/20 Stratified Split | Positive Rate: 23.77%)
+| Model | 5-Fold CV ROC-AUC | Holdout Test ROC-AUC | Holdout Test PR-AUC | Recall @ 0.5 |
+| :--- | :---: | :---: | :---: | :---: |
+| Logistic Regression (`class_weight='balanced'`) | `0.6191` | `0.6183` | `0.3866` | `55.7%` |
+| **Random Forest (Champion)** (`class_weight='balanced'`) | **`0.6321`** | **`0.6540`** | **`0.4012`** | `49.7%` |
+
+- **Strong Lift Over Baseline Without Leakage:** Random Forest achieves **0.6540 ROC-AUC** and **0.4012 PR-AUC** (`+69%` lift over the `0.2377` random-baseline PR-AUC) using *only* Day-1 trial design features—realistic for clinical trials where post-launch drug efficacy and safety are unknown at launch.
+- **Top Pre-Launch Risk Drivers (Holdout Permutation Importance + LR Direction):**
+  1. **Sponsor Class (`sponsor_class`):** Academic (`OTHER`) trials carry significantly higher attrition risk (`coef = +0.1731`), while `NIH`-backed trials carry lower risk (`coef = -0.0913`).
+  2. **Eligibility Complexity (`eligibility_char_len`, `inclusion_count`, `exclusion_count`, `exclusion_ratio`):** Longer, more restrictive eligibility protocols directly increase early attrition risk (`coef = +0.1076`).
+  3. **Therapeutic Area (`therapeutic_area`):** Oncology increases risk (`coef = +0.1041`) relative to Neurology (`coef = -0.1460`).
+  4. **Operational Footprint (`country_count`, `site_count`, `has_missing_locations`):** Larger multi-center footprints reduce risk (`coef = -0.1601`), while missing/unactivated site listings strongly increase risk (`coef = +0.2053`).
+- **Artifacts Exported for Phase 4 (Streamlit & Power BI):** `data/processed/model_evaluation_summary.json` and `data/processed/trial_risk_predictions.csv`.
