@@ -8,6 +8,9 @@ DATA_DIR: Path = PROJECT_ROOT / "data"
 RAW_DATA_DIR: Path = DATA_DIR / "raw"
 PROCESSED_DATA_DIR: Path = DATA_DIR / "processed"
 SQL_DIR: Path = PROJECT_ROOT / "sql"
+DB_PATH: Path = DATA_DIR / "clinical_trials.db"
+SCHEMA_PATH: Path = SQL_DIR / "schema.sql"
+ANALYTICS_SQL_PATH: Path = SQL_DIR / "analytics_queries.sql"
 
 # ClinicalTrials.gov REST API v2 configuration
 API_BASE_URL: str = "https://clinicaltrials.gov/api/v2/studies"
