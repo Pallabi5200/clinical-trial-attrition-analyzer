@@ -1,5 +1,10 @@
 # Clinical Trial Recruitment Bottleneck & Attrition Analyzer
 
+[![Run Unit Tests (CI)](https://github.com/Pallabi5200/clinical-trial-attrition-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/Pallabi5200/clinical-trial-attrition-analyzer/actions/workflows/ci.yml)
+[![Live Streamlit App](https://img.shields.io/badge/Live%20Demo-Streamlit%20App-FF4B4B?logo=streamlit&logoColor=white)](https://clinical-trial-attrition-analyzer.streamlit.app/)
+
+**Live Interactive Dashboard:** https://clinical-trial-attrition-analyzer.streamlit.app/
+
 A portfolio-grade end-to-end data engineering, SQL analytics, and leakage-free machine learning project analyzing early trial termination and recruitment bottlenecks across **Oncology** vs. **Neurology** Phase I–III interventional clinical trials using real-world data from the **ClinicalTrials.gov REST API v2**.
 
 ---
