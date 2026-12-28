@@ -1,0 +1,1515 @@
+sponsor_id,sponsor_name,sponsor_class
+1,"Par Pharmaceutical, Inc.",INDUSTRY
+2,4SC AG,INDUSTRY
+3,"AmMax Bio, Inc.",INDUSTRY
+4,M.D. Anderson Cancer Center,OTHER
+5,Codiak BioSciences,INDUSTRY
+6,Daiichi Sankyo,INDUSTRY
+7,University of Utah,OTHER
+8,"Teva Branded Pharmaceutical Products R&D, Inc.",INDUSTRY
+9,Bristol-Myers Squibb,INDUSTRY
+10,Bayer,INDUSTRY
+11,"Eric Jacobsen, MD",OTHER
+12,"National Heart, Lung, and Blood Institute (NHLBI)",NIH
+13,OSI Pharmaceuticals,INDUSTRY
+14,GlaxoSmithKline,INDUSTRY
+15,University of Cincinnati,OTHER
+16,"University College, London",OTHER
+17,Universitaire Ziekenhuizen KU Leuven,OTHER
+18,"Fondazione IRCCS Istituto Nazionale dei Tumori, Milano",OTHER
+19,Eastern Cooperative Oncology Group,NETWORK
+20,OHSU Knight Cancer Institute,OTHER
+21,National Cancer Institute (NCI),NIH
+22,University of Chicago,OTHER
+23,Tianjin Medical University Cancer Institute and Hospital,OTHER
+24,Asan Medical Center,OTHER
+25,"Amsterdam UMC, location VUmc",OTHER
+26,Abbott,INDUSTRY
+27,Burzynski Research Institute,OTHER
+28,Memorial Sloan Kettering Cancer Center,OTHER
+29,Novartis Pharmaceuticals,INDUSTRY
+30,"ImmunoFrontier, Inc.",INDUSTRY
+31,Vanderbilt-Ingram Cancer Center,OTHER
+32,Imperial College London,OTHER
+33,The University of Hong Kong,OTHER
+34,Dana-Farber Cancer Institute,OTHER
+35,Mario Negri Institute for Pharmacological Research,OTHER
+36,Dr. Yoo-Joung Ko,OTHER
+37,Soligenix,INDUSTRY
+38,"University of Wisconsin, Madison",OTHER
+39,University of Iowa,OTHER
+40,"Aadi Bioscience, Inc.",INDUSTRY
+41,Case Comprehensive Cancer Center,OTHER
+42,Konstantin Dragnev,OTHER
+43,Alliance for Clinical Trials in Oncology,OTHER
+44,Aga Khan University,OTHER
+45,"University Health Network, Toronto",OTHER
+46,Grupo Espanol Multidisciplinario del Cancer Digestivo,OTHER
+47,Hoffmann-La Roche,INDUSTRY
+48,Fred Hutchinson Cancer Center,OTHER
+49,Cellxpert Biotechnology Corp.,INDUSTRY
+50,University of Texas Southwestern Medical Center,OTHER
+51,Inova Health Care Services,OTHER
+52,SWOG Cancer Research Network,NETWORK
+53,NYU Langone Health,OTHER
+54,Photocure,INDUSTRY
+55,Menarini Group,INDUSTRY
+56,Boneca Corporation,INDUSTRY
+57,"Imbioray (Hangzhou) Biomedicine Co., Ltd.",INDUSTRY
+58,David Peereboom,OTHER
+59,Medical Research Council,OTHER_GOV
+60,Veeda Oncology,OTHER
+61,European Organisation for Research and Treatment of Cancer - EORTC,NETWORK
+62,GBG Forschungs GmbH,OTHER
+63,Sanofi,INDUSTRY
+64,Astellas Pharma Inc,INDUSTRY
+65,Belgian Gynaecological Oncology Group,OTHER
+66,Acerta Pharma BV,INDUSTRY
+67,British Columbia Cancer Agency,OTHER
+68,Qingdao Central Hospital,OTHER
+69,"Nanjing Leads Biolabs Co.,Ltd",INDUSTRY
+70,"Epizyme, Inc.",INDUSTRY
+71,Amy Tiersten,OTHER
+72,Boehringer Ingelheim,INDUSTRY
+73,Eastern Hepatobiliary Surgery Hospital,OTHER
+74,Roger Williams Medical Center,OTHER
+75,Future University in Egypt,OTHER
+76,"Ionis Pharmaceuticals, Inc.",INDUSTRY
+77,"L & L Bio Co., Ltd., Ningbo, China",INDUSTRY
+78,Hackensack Meridian Health,OTHER
+79,SystImmune Inc.,INDUSTRY
+80,Heidelberg University,OTHER
+81,H. Lee Moffitt Cancer Center and Research Institute,OTHER
+82,Children's Oncology Group,NETWORK
+83,Radiation Therapy Oncology Group,NETWORK
+84,Duke University,OTHER
+85,Pierian Biosciences,INDUSTRY
+86,Silenseed Ltd,INDUSTRY
+87,Achieve Life Sciences,INDUSTRY
+88,Herlev Hospital,OTHER
+89,Repare Therapeutics,INDUSTRY
+90,Washington University School of Medicine,OTHER
+91,InSightec,INDUSTRY
+92,"Ono Pharmaceutical Co., Ltd.",INDUSTRY
+93,Merck Sharp & Dohme LLC,INDUSTRY
+94,Sun Yat-sen University,OTHER
+95,Eli Lilly and Company,INDUSTRY
+96,Pfizer,INDUSTRY
+97,"Nancy Lin, MD",OTHER
+98,Carrick Therapeutics Limited,INDUSTRY
+99,Institut Paoli-Calmettes,OTHER
+100,"Sichuan J.Z. Bio-chemical Science and Technology Development Co., Ltd",INDUSTRY
+101,Nantes University Hospital,OTHER
+102,The Netherlands Cancer Institute,OTHER
+103,Provectus Pharmaceuticals,INDUSTRY
+104,Dorte Nielsen,OTHER
+105,University of Alabama at Birmingham,OTHER
+106,Massachusetts General Hospital,OTHER
+107,UNICANCER,OTHER
+108,University of British Columbia,OTHER
+109,howard safran,OTHER
+110,Zodiac Produtos Farmaceuticos S.A.,INDUSTRY
+111,WiSP Wissenschaftlicher Service Pharma GmbH,OTHER
+112,"COL George Peoples, MD, FACS",FED
+113,AstraZeneca,INDUSTRY
+114,Celgene,INDUSTRY
+115,University Hospital Southampton NHS Foundation Trust,OTHER
+116,Cambridge University Hospitals NHS Foundation Trust,OTHER
+117,CytoVac A/S,INDUSTRY
+118,Gynecologic Oncology Group,NETWORK
+119,Mayo Clinic,OTHER
+120,"University Hospital, Limoges",OTHER
+121,Baki Topal,OTHER
+122,University of Arizona,OTHER
+123,University of Michigan Rogel Cancer Center,OTHER
+124,"Astex Pharmaceuticals, Inc.",INDUSTRY
+125,"Puma Biotechnology, Inc.",INDUSTRY
+126,"National University Hospital, Singapore",OTHER
+127,Italfarmaco,INDUSTRY
+128,ADC Therapeutics S.A.,INDUSTRY
+129,"MEI Pharma, Inc.",INDUSTRY
+130,Sunnybrook Health Sciences Centre,OTHER
+131,Intarcia Therapeutics,INDUSTRY
+132,Amgen,INDUSTRY
+133,AIDS Malignancy Consortium,NETWORK
+134,University of Southern California,OTHER
+135,Lakefront Biotherapeutics NV,INDUSTRY
+136,"EMD Serono Research & Development Institute, Inc.",INDUSTRY
+137,AGO Study Group,OTHER
+138,"Millennium Pharmaceuticals, Inc.",INDUSTRY
+139,University Hospital Muenster,OTHER
+140,National Center for Research Resources (NCRR),NIH
+141,Konkuk University Medical Center,OTHER
+142,Johns Hopkins University,OTHER
+143,Swedish Orphan Biovitrum,INDUSTRY
+144,National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK),NIH
+145,"Samus Therapeutics, Inc.",INDUSTRY
+146,University of Southampton,OTHER
+147,NCIC Clinical Trials Group,NETWORK
+148,Valerio Therapeutics,INDUSTRY
+149,Trans Tasman Radiation Oncology Group,OTHER
+150,MedImmune LLC,INDUSTRY
+151,Swiss Cancer Institute,OTHER
+152,"Janssen Research & Development, LLC",INDUSTRY
+153,Alaunos Therapeutics,INDUSTRY
+154,"Molecular Insight Pharmaceuticals, Inc.",INDUSTRY
+155,PharmaEngine,INDUSTRY
+156,"Array Biopharma, now a wholly owned subsidiary of Pfizer",INDUSTRY
+157,Beijing Neurosurgical Institute,OTHER
+158,Zealand University Hospital,OTHER
+159,Icahn School of Medicine at Mount Sinai,OTHER
+160,Hyo Song Kim,OTHER
+161,Central European Cooperative Oncology Group,OTHER
+162,"Tragara Pharmaceuticals, Inc.",INDUSTRY
+163,"Beijing Biostar Pharmaceuticals Co., Ltd.",INDUSTRY
+164,Sichuan University,OTHER
+165,Verrica Pharmaceuticals Inc.,INDUSTRY
+166,University of Louisville,OTHER
+167,BerGenBio ASA,INDUSTRY
+168,Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins,OTHER
+169,"Jiangsu HengRui Medicine Co., Ltd.",INDUSTRY
+170,Galderma R&D,INDUSTRY
+171,"Chia Tai Tianqing Pharmaceutical Group Co., Ltd.",INDUSTRY
+172,"University of California, San Francisco",OTHER
+173,Medical College of Wisconsin,OTHER
+174,Stanford University,OTHER
+175,Annick Desjardins,OTHER
+176,Phoenix Molecular Imaging,OTHER
+177,Istituto Clinico Humanitas,OTHER
+178,Poitiers University Hospital,OTHER
+179,Bruno C. Medeiros,OTHER
+180,"Daiichi Sankyo Co., Ltd.",INDUSTRY
+181,Barbara Ann Karmanos Cancer Institute,OTHER
+182,Samsung Medical Center,OTHER
+183,Radionetics Oncology,INDUSTRY
+184,Centre Henri Becquerel,OTHER
+185,Takeda,INDUSTRY
+186,Xspray Pharma AB,INDUSTRY
+187,Ipsen,INDUSTRY
+188,Aurigene Discovery Technologies Limited,INDUSTRY
+189,Celgene Corporation,INDUSTRY
+190,Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau,OTHER
+191,Gilead Sciences,INDUSTRY
+192,"National Cancer Center, Korea",OTHER_GOV
+193,Pyramid Biosciences,INDUSTRY
+194,"Liza Villaruz, MD",OTHER
+195,Peking University,OTHER
+196,City of Hope Medical Center,OTHER
+197,GTx,INDUSTRY
+198,Weprom,OTHER
+199,Highlight Therapeutics,INDUSTRY
+200,Celyad Oncology SA,INDUSTRY
+201,University of Pittsburgh,OTHER
+202,"K-Group Alpha, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc.",INDUSTRY
+203,The University of Texas Health Science Center at San Antonio,OTHER
+204,Servier Bio-Innovation LLC,INDUSTRY
+205,Morphotek,INDUSTRY
+206,"Institute of Cancer Research, United Kingdom",OTHER
+207,"Shanghai Junshi Bioscience Co., Ltd.",OTHER
+208,TetraLogic Pharmaceuticals,INDUSTRY
+209,"Kyowa Kirin Co., Ltd.",INDUSTRY
+210,"Mast Therapeutics, Inc.",INDUSTRY
+211,"Sun Pharmaceutical Industries, Inc.",INDUSTRY
+212,Sosei,INDUSTRY
+213,Northwestern University,OTHER
+214,University of Erlangen-Nürnberg Medical School,OTHER
+215,Pennington Biomedical Research Center,OTHER
+216,University of Miami,OTHER
+217,Hokkaido Gastrointestinal Cancer Study Group,OTHER
+218,Argos Therapeutics,INDUSTRY
+219,Gruppo Italiano per lo studio dei Carcinomi dell'Apparato Digerente,OTHER
+220,German CLL Study Group,OTHER
+221,Medivir,INDUSTRY
+222,"Eucure (Beijing) Biopharma Co., Ltd",INDUSTRY
+223,"Oncoethix GmbH, a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",INDUSTRY
+224,"CASI pharmaceuticals, Inc.",INDUSTRY
+225,Quest PharmaTech Inc.,INDUSTRY
+226,University of Leipzig,OTHER
+227,Eisai Inc.,INDUSTRY
+228,"Johnson & Johnson Pharmaceutical Research & Development, L.L.C.",INDUSTRY
+229,The Cleveland Clinic,OTHER
+230,Columbia University,OTHER
+231,National Cheng-Kung University Hospital,OTHER
+232,PETHEMA Foundation,OTHER
+233,University Hospital Tuebingen,OTHER
+234,CONKO-Studiengruppe,OTHER
+235,Georgetown University,OTHER
+236,Japan Breast Cancer Research Group,OTHER
+237,Tao OUYANG,OTHER
+238,Taipei Medical University WanFang Hospital,OTHER
+239,"PrECOG, LLC.",OTHER
+240,MD Anderson International Spain SA,OTHER
+241,"The University of Texas Medical Branch, Galveston",OTHER
+242,"Moleculin Biotech, Inc.",INDUSTRY
+243,"Betta Pharmaceuticals Co., Ltd.",INDUSTRY
+244,Karyopharm Therapeutics Inc,INDUSTRY
+245,Vejle Hospital,OTHER
+246,"Oncoimmune, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",INDUSTRY
+247,US Department of Veterans Affairs,FED
+248,Kirilys Therapeutics Inc.,INDUSTRY
+249,"United States Naval Medical Center, San Diego",FED
+250,Beth Israel Deaconess Medical Center,OTHER
+251,LEO Pharma,INDUSTRY
+252,GERCOR - Multidisciplinary Oncology Cooperative Group,OTHER
+253,Mashhad University of Medical Sciences,OTHER
+254,AeRang Kim,OTHER
+255,BeiGene,INDUSTRY
+256,"Translational Research Center for Medical Innovation, Kobe, Hyogo, Japan",OTHER
+257,University of South Florida,OTHER
+258,St. Jude Children's Research Hospital,OTHER
+259,The First Affiliated Hospital with Nanjing Medical University,OTHER
+260,AbbVie,INDUSTRY
+261,AGC Biologics S.p.A.,INDUSTRY
+262,"Shanghai Pulmonary Hospital, Shanghai, China",OTHER
+263,"Mirror Biologics, Inc.",INDUSTRY
+264,Biocad,INDUSTRY
+265,Corewell Health West,OTHER
+266,Lecia V. Sequist,OTHER
+267,Chinese Academy of Medical Sciences,OTHER
+268,North Central Cancer Treatment Group,NETWORK
+269,Blue Earth Diagnostics,INDUSTRY
+270,Vascular Biogenics Ltd. operating as VBL Therapeutics,INDUSTRY
+271,University of Nebraska,OTHER
+272,Haruhiko Fukuda,OTHER
+273,"Haihe Biopharma Co., Ltd.",INDUSTRY
+274,"Jiangsu Simcere Pharmaceutical Co., Ltd.",INDUSTRY
+275,Maastricht Radiation Oncology,OTHER
+276,"Cyclacel Pharmaceuticals, Inc.",INDUSTRY
+277,"Harold J. Burstein, MD, PhD",OTHER
+278,UMC Utrecht,OTHER
+279,Grupo Espanol de Tumores Neuroendocrinos,OTHER
+280,Vical,INDUSTRY
+281,"AVEO Pharmaceuticals, Inc.",INDUSTRY
+282,"Calibr, a division of Scripps Research",OTHER
+283,"National Cancer Centre, Singapore",OTHER
+284,Arbeitsgemeinschaft medikamentoese Tumortherapie,OTHER
+285,Southern Europe New Drug Organization,OTHER
+286,Aktion Bronchialkarzinom e.V.,OTHER
+287,ARCAGY/ GINECO GROUP,OTHER
+288,"University Hospital, Grenoble",OTHER
+289,University of Pennsylvania,OTHER
+290,Prelude Therapeutics Incorporated,INDUSTRY
+291,Milton S. Hershey Medical Center,OTHER
+292,"BlueSphere Bio, Inc",INDUSTRY
+293,Akeso,INDUSTRY
+294,Albert Einstein College of Medicine,OTHER
+295,MedSIR,OTHER
+296,"Infinity Pharmaceuticals, Inc.",INDUSTRY
+297,"BioAtla, Inc.",INDUSTRY
+298,Tufts Medical Center,OTHER
+299,"Alliance Foundation Trials, LLC.",OTHER
+300,Eben Rosenthal,OTHER
+301,Redx Pharma Ltd,INDUSTRY
+302,Children's Hospital of Philadelphia,OTHER
+303,Jun Zhang,OTHER
+304,"Alteogen, Inc.",INDUSTRY
+305,Ascentage Pharma Group Inc.,INDUSTRY
+306,Center Trials & Treatment Europe,NETWORK
+307,"Tesaro, Inc.",INDUSTRY
+308,New Mexico Cancer Research Alliance,OTHER
+309,Chugai Pharmaceutical,INDUSTRY
+310,Amgen Research (Munich) GmbH,INDUSTRY
+311,National Institutes of Health Clinical Center (CC),NIH
+312,Henan Cancer Hospital,OTHER_GOV
+313,University Medical Center Groningen,OTHER
+314,Centre Oscar Lambret,OTHER
+315,Emory University,OTHER
+316,"University Hospital, Lille",OTHER
+317,Richard Crosby,OTHER
+318,"F. Stephen Hodi, MD",OTHER
+319,Rambam Health Care Campus,OTHER
+320,Johannes Gutenberg University Mainz,OTHER
+321,International Extranodal Lymphoma Study Group (IELSG),OTHER
+322,"CSPC ZhongQi Pharmaceutical Technology Co., Ltd.",INDUSTRY
+323,Institut de Recherches Internationales Servier,OTHER
+324,Ferring Pharmaceuticals,INDUSTRY
+325,Exelixis,INDUSTRY
+326,Novartis,INDUSTRY
+327,Wake Forest University Health Sciences,OTHER
+328,Gruppo Italiano Studio Linfomi,OTHER
+329,"Athenex, Inc.",INDUSTRY
+330,Ontario Clinical Oncology Group (OCOG),OTHER
+331,"Guangzhou Gloria Biosciences Co., Ltd.",INDUSTRY
+332,PDS Biotechnology Corp.,INDUSTRY
+333,Virginia Commonwealth University,OTHER
+334,Repros Therapeutics Inc.,INDUSTRY
+335,Pulmonary Hospital Zakopane,OTHER
+336,Kirby Institute,OTHER_GOV
+337,Nina Bhardwaj,OTHER
+338,Aalborg University Hospital,OTHER
+339,Fox Chase Cancer Center,OTHER
+340,"Zai Lab (Shanghai) Co., Ltd.",INDUSTRY
+341,"Qilu Pharmaceutical Co., Ltd.",INDUSTRY
+342,University of Vermont,OTHER
+343,Shanghai Chest Hospital,OTHER
+344,Taichung Veterans General Hospital,OTHER
+345,Yale University,OTHER
+346,Beijing 302 Hospital,OTHER
+347,Roswell Park Cancer Institute,OTHER
+348,"Cancer Institute and Hospital, Chinese Academy of Medical Sciences",OTHER
+349,Zhejiang Provincial People's Hospital,OTHER
+350,Syndax Pharmaceuticals,INDUSTRY
+351,"Turning Point Therapeutics, Inc.",INDUSTRY
+352,EMD Serono,INDUSTRY
+353,UNC Lineberger Comprehensive Cancer Center,OTHER
+354,"Delta-Fly Pharma, Inc.",INDUSTRY
+355,H3 Biomedicine Inc.,INDUSTRY
+356,"Anne Comi, MD",OTHER
+357,Centre Leon Berard,OTHER
+358,Center Eugene Marquis,OTHER
+359,"Fuda Cancer Hospital, Guangzhou",OTHER
+360,"Southeast University, China",OTHER
+361,University of Arkansas,OTHER
+362,"Masonic Cancer Center, University of Minnesota",OTHER
+363,"Armando Santoro, MD",OTHER
+364,US Oncology Research,INDUSTRY
+365,Synta Pharmaceuticals Corp.,INDUSTRY
+366,CCTU- Cancer Theme,OTHER
+367,"Bexion Pharmaceuticals, Inc.",INDUSTRY
+368,Facet Biotech,INDUSTRY
+369,The Affiliated Hospital of the Chinese Academy of Military Medical Sciences,OTHER
+370,Pancreatic Cancer Research Team,OTHER
+371,The First Affiliated Hospital of Soochow University,OTHER
+372,"Hinova Pharmaceuticals USA, Inc.",INDUSTRY
+373,Western Regional Medical Center,OTHER
+374,Genmab,INDUSTRY
+375,"miRagen Therapeutics, Inc.",INDUSTRY
+376,"InxMed (Shanghai) Co., Ltd.",INDUSTRY
+377,VA Office of Research and Development,FED
+378,Incyte Corporation,INDUSTRY
+379,Institut de Cancérologie de Lorraine,OTHER
+380,"National Cancer Institute, Slovakia",OTHER_GOV
+381,Handok Inc.,INDUSTRY
+382,"On Target Laboratories, LLC",INDUSTRY
+383,Austrian Breast & Colorectal Cancer Study Group,NETWORK
+384,"OncXerna Theraputics, Inc.",INDUSTRY
+385,Poniard Pharmaceuticals,INDUSTRY
+386,Oxford BioMedica,INDUSTRY
+387,"Arcus Biosciences, Inc.",INDUSTRY
+388,Ohio State University Comprehensive Cancer Center,OTHER
+389,Seagen Inc.,INDUSTRY
+390,AIO-Studien-gGmbH,OTHER
+391,"Candel Therapeutics, Inc.",INDUSTRY
+392,"University Hospital, Caen",OTHER
+393,AHS Cancer Control Alberta,OTHER
+394,GE Healthcare,INDUSTRY
+395,University Hospitals Bristol and Weston NHS Foundation Trust,OTHER
+396,Fudan University,OTHER
+397,Lene Meldgaard Knudsen,OTHER
+398,"Everfront Biotech Co., Ltd.",INDUSTRY
+399,Cephalon,INDUSTRY
+400,Genome & Company,INDUSTRY
+401,Assistance Publique - Hôpitaux de Paris,OTHER
+402,Antonio Fojo,OTHER
+403,Ottawa Hospital Research Institute,OTHER
+404,"Copenhagen University Hospital, Rigshospitalet",OTHER
+405,"Suzanne George, MD",OTHER
+406,Jonsson Comprehensive Cancer Center,OTHER
+407,"University Hospital, Ghent",OTHER
+408,Institut Bergonié,OTHER
+409,Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia,OTHER
+410,TORQUR,INDUSTRY
+411,Medinova AG,INDUSTRY
+412,"Daniel George, MD",OTHER
+413,"Xencor, Inc.",INDUSTRY
+414,The Christie NHS Foundation Trust,OTHER
+415,Fondazione Italiana Linfomi - ETS,OTHER
+416,Corcept Therapeutics,INDUSTRY
+417,Medical University of South Carolina,OTHER
+418,University of Florida,OTHER
+419,CSL Limited,INDUSTRY
+420,University of Illinois Chicago,OTHER
+421,"Genentech, Inc.",INDUSTRY
+422,iTeos Therapeutics,INDUSTRY
+423,David D'Andrea,OTHER
+424,Dartmouth-Hitchcock Medical Center,OTHER
+425,Mundipharma Research GmbH & Co KG,INDUSTRY
+426,Kosin University Gospel Hospital,OTHER
+427,University of Washington,OTHER
+428,VU University of Amsterdam,OTHER
+429,PV-Nord,OTHER
+430,Orano Med LLC,INDUSTRY
+431,"China Medical University, China",OTHER
+432,Cantargia AB,INDUSTRY
+433,Cedars-Sinai Medical Center,OTHER
+434,"Spectrum Pharmaceuticals, Inc",INDUSTRY
+435,Mateon Therapeutics,INDUSTRY
+436,Spanish Breast Cancer Research Group,OTHER
+437,pharmaand GmbH,INDUSTRY
+438,"Tyme, Inc",INDUSTRY
+439,CanBas Co. Ltd.,INDUSTRY
+440,NewLink Genetics Corporation,INDUSTRY
+441,PharmaMar,INDUSTRY
+442,Cytokinetics,INDUSTRY
+443,Federation Francophone de Cancerologie Digestive,OTHER
+444,DKMS gemeinnützige GmbH,OTHER
+445,New York Medical College,OTHER
+446,Geron Corporation,INDUSTRY
+447,National Taiwan University Hospital,OTHER
+448,"Taiho Oncology, Inc.",INDUSTRY
+449,"Sunshine Lake Pharma Co., Ltd.",INDUSTRY
+450,Jewish General Hospital,OTHER
+451,"Genexine, Inc.",INDUSTRY
+452,AEterna Zentaris,INDUSTRY
+453,INSYS Therapeutics Inc,INDUSTRY
+454,Bavarian Nordic,INDUSTRY
+455,"SynerGene Therapeutics, Inc.",INDUSTRY
+456,"Astellas Pharma Global Development, Inc.",INDUSTRY
+457,Medical Enterprises Europe B.V.,INDUSTRY
+458,"Nurix Therapeutics, Inc.",INDUSTRY
+459,Zentera Therapeutics HK Limited,INDUSTRY
+460,"Traws Pharma, Inc.",INDUSTRY
+461,Transgene,INDUSTRY
+462,Michael Benatar,OTHER
+463,Cornerstone Pharmaceuticals,INDUSTRY
+464,Garden State Cancer Center at the Center for Molecular Medicine and Immunology,OTHER
+465,Korea Research Foundation,OTHER
+466,Baylor College of Medicine,OTHER
+467,Shanghai Juncell Therapeutics,INDUSTRY
+468,Hellenic Oncology Research Group,OTHER
+469,Chinese University of Hong Kong,OTHER
+470,"Volastra Therapeutics, Inc.",INDUSTRY
+471,"Merck KGaA, Darmstadt, Germany",INDUSTRY
+472,Kentuckiana Cancer Institute,OTHER
+473,Emergent BioSolutions,INDUSTRY
+474,University of Oklahoma,OTHER
+475,Oncopeptides AB,INDUSTRY
+476,Seema Nagpal,OTHER
+477,"Immorna Biotherapeutics, Inc.",INDUSTRY
+478,Institut fuer Frauengesundheit,OTHER
+479,"Gustave Roussy, Cancer Campus, Grand Paris",OTHER
+480,Hoosier Cancer Research Network,OTHER
+481,Intergroupe Francophone de Cancerologie Thoracique,OTHER
+482,"Keros Therapeutics, Inc.",INDUSTRY
+483,"National Health Research Institutes, Taiwan",OTHER
+484,Goethe University,OTHER
+485,Tae Won Kim,OTHER
+486,Thomas Jefferson University,OTHER
+487,Basilea Pharmaceutica,INDUSTRY
+488,"Xoft, Inc.",INDUSTRY
+489,Imunon,INDUSTRY
+490,"University Hospital, Basel, Switzerland",OTHER
+491,Biogen,INDUSTRY
+492,International Atomic Energy Agency,OTHER_GOV
+493,Celldex Therapeutics,INDUSTRY
+494,The Second Affiliated Hospital of Kunming Medical University,OTHER
+495,Huazhong University of Science and Technology,OTHER
+496,Janssen Pharmaceutical K.K.,INDUSTRY
+497,Hallym University Medical Center,OTHER
+498,Pharmacyclics LLC.,INDUSTRY
+499,PhytoHealth Corporation,INDUSTRY
+500,Famewave Ltd.,INDUSTRY
+501,Temple University,OTHER
+502,"Oncology Specialists, S.C.",OTHER
+503,Swisse Wellness Pty Ltd,INDUSTRY
+504,Helse Stavanger HF,OTHER_GOV
+505,Rigel Pharmaceuticals,INDUSTRY
+506,University of Sao Paulo,OTHER
+507,"TJ Biopharma Co., Ltd.",INDUSTRY
+508,Korea Cancer Center Hospital,OTHER
+509,"Northside Hospital, Inc.",OTHER
+510,Aya Mohamed Sadek Elsaid,OTHER
+511,Adagene Inc,INDUSTRY
+512,Ludwig Institute for Cancer Research,OTHER
+513,Papworth Hospital NHS Foundation Trust,OTHER_GOV
+514,Gruppo Italiano Malattie EMatologiche dell'Adulto,OTHER
+515,Endeavor Health,OTHER
+516,"Kura Oncology, Inc.",INDUSTRY
+517,NSABP Foundation Inc,NETWORK
+518,University of Cologne,OTHER
+519,"Marker Therapeutics, Inc.",INDUSTRY
+520,Jennerex Biotherapeutics,INDUSTRY
+521,Immunocore Ltd,INDUSTRY
+522,Lantheus Biosciences Ltd.,INDUSTRY
+523,"SkinJect, Inc.",INDUSTRY
+524,Nerviano Medical Sciences,INDUSTRY
+525,"Eisai Co., Ltd.",INDUSTRY
+526,Shenzhen Geno-Immune Medical Institute,OTHER
+527,The Canadian College of Naturopathic Medicine,OTHER
+528,"Jiangsu Alphamab Biopharmaceuticals Co., Ltd",INDUSTRY
+529,Innate Pharma,INDUSTRY
+530,"SpringWorks Therapeutics, Inc., a healthcare company of Merck KGaA, Darmstadt, Germany",INDUSTRY
+531,Stephen P. Merry,OTHER
+532,Hong Kong Baptist University,OTHER
+533,Japan Multinational Trial Organization,OTHER
+534,BIND Therapeutics,INDUSTRY
+535,James J Lee,OTHER
+536,Dr. Te Vuong,OTHER
+537,920th Hospital of Joint Logistics Support Force of People's Liberation Army of China,OTHER
+538,Alberta Children's Hospital,OTHER
+539,Institut du Cancer de Montpellier - Val d'Aurelle,OTHER
+540,Royal Marsden NHS Foundation Trust,OTHER
+541,AmpliMed Corporation,INDUSTRY
+542,Southern Illinois University,OTHER
+543,Jules Bordet Institute,OTHER
+544,HonorHealth Research Institute,OTHER
+545,"Shanghai Zerun Biotechnology Co.,Ltd",INDUSTRY
+546,"Bangabandhu Sheikh Mujib Medical University, Dhaka, Bangladesh",OTHER
+547,European Institute of Oncology,OTHER
+548,Hospital Universitario Dr. Jose E. Gonzalez,OTHER
+549,Medical Enterprises Ltd.,INDUSTRY
+550,Korea University Anam Hospital,OTHER
+551,Fundacion Miguel Servet,OTHER
+552,New Approaches to Neuroblastoma Therapy Consortium,OTHER
+553,"University Hospital, Udine, Italy",OTHER
+554,Abramson Cancer Center at Penn Medicine,OTHER
+555,UroGen Pharma Ltd.,INDUSTRY
+556,"Donna Hammond, PhD",OTHER
+557,Epeius Biotechnologies,INDUSTRY
+558,"University of Maryland, Baltimore",OTHER
+559,Fondazione EMN Italy Onlus,OTHER
+560,Alberta Health services,OTHER
+561,Jennifer Amengual,OTHER
+562,Azienda Ospedaliera San Giovanni Battista,OTHER
+563,James Rubenstein,OTHER
+564,Hutchison Medipharma Limited,INDUSTRY
+565,Fondazione Matilde Tettamanti Menotti De Marchi Onlus,OTHER
+566,Loyola University,OTHER
+567,"Genzyme, a Sanofi Company",INDUSTRY
+568,Loma Linda University,OTHER
+569,"Children's Hospital Medical Center, Cincinnati",OTHER
+570,"Peng Wang, MD PhD",OTHER
+571,Norwegian Breast Cancer Group,OTHER
+572,Collin Blakely,OTHER
+573,University Hospital Heidelberg,OTHER
+574,Endocyte,INDUSTRY
+575,Herbert Irving Comprehensive Cancer Center,OTHER
+576,Bayside Health,OTHER_GOV
+577,Brown University,OTHER
+578,Anand Jillella,OTHER
+579,Nik Hazlina,OTHER
+580,"Inmune Bio, Inc.",INDUSTRY
+581,"Binhui Biopharmaceutical Co., Ltd.",INDUSTRY
+582,Siemens Molecular Imaging,INDUSTRY
+583,Telik,INDUSTRY
+584,Shanghai Ninth People's Hospital Affiliated to Shanghai Jiao Tong University,OTHER
+585,Genta Incorporated,INDUSTRY
+586,"Sensei Biotherapeutics, Inc.",INDUSTRY
+587,"SCRI Development Innovations, LLC",OTHER
+588,La Jolla Pharmaceutical Company,INDUSTRY
+589,Elizabeth Davis,OTHER
+590,Karen Carty,OTHER
+591,Capital Medical University,OTHER
+592,Tanta University,OTHER
+593,Cancer Trials Ireland,NETWORK
+594,Mesoblast International Sàrl,INDUSTRY
+595,"Lowell Anthony, MD",OTHER
+596,Polaris Group,INDUSTRY
+597,Karus Therapeutics Limited,INDUSTRY
+598,"Strategic Science & Technologies, LLC",INDUSTRY
+599,Beta Pharma Shanghai,INDUSTRY
+600,Dendreon,INDUSTRY
+601,Mario Boccadoro,OTHER
+602,Heidelberg Pharma AG,INDUSTRY
+603,Nanjing Legend Biotech Co.,INDUSTRY
+604,Ronald Hoffman,OTHER
+605,Indiana University,OTHER
+606,Yonsei University,OTHER
+607,Jubilant Innovation Ltd.,INDUSTRY
+608,"PapiVax Biotech, Inc.",OTHER
+609,"Clovis Oncology, Inc.",INDUSTRY
+610,"Juno Therapeutics, Inc., a Bristol-Myers Squibb Company",INDUSTRY
+611,"Juno Therapeutics, a Subsidiary of Celgene",INDUSTRY
+612,Shandong Cancer Hospital and Institute,OTHER
+613,"Gradalis, Inc.",INDUSTRY
+614,Universitair Ziekenhuis Brussel,OTHER
+615,S*BIO,INDUSTRY
+616,McGill University,OTHER
+617,argenx,INDUSTRY
+618,Azienda Ospedaliero-Universitaria Consorziale Policlinico di Bari,OTHER
+619,Hospital Israelita Albert Einstein,OTHER
+620,"Patrick Y. Wen, MD",OTHER
+621,Daniel Landi,OTHER
+622,"Oncorus, Inc.",INDUSTRY
+623,Hospital General Universitario Elche,OTHER
+624,University of Oxford,OTHER
+625,Cancer Research UK,OTHER
+626,BioNTech SE,INDUSTRY
+627,Jazz Pharmaceuticals,INDUSTRY
+628,University of Hawaii Cancer Research Center,OTHER
+629,Adam Olson,OTHER
+630,Costantine Albany,OTHER
+631,Mirati Therapeutics Inc.,INDUSTRY
+632,Peking University Cancer Hospital & Institute,OTHER
+633,Leap of Faith Technologies,INDUSTRY
+634,Nuvation Bio Inc.,INDUSTRY
+635,Institute for Cancer Prevention (IFCP),OTHER
+636,University of Alberta,OTHER
+637,"Endo USA Inc., a Keenova Therapeutics Company",INDUSTRY
+638,Fundació Sant Joan de Déu,OTHER
+639,Ulrik Lassen,OTHER
+640,Centre Francois Baclesse,OTHER
+641,Sanford Health,OTHER
+642,Lutris Pharma Ltd.,INDUSTRY
+643,"National Atomic Research Institute, Taiwan",OTHER
+644,Fred Hutchinson Cancer Research Center/University of Washington Cancer Consortium,OTHER
+645,Matthew R Quigley,OTHER
+646,Institut de Cancérologie de la Loire,OTHER
+647,"Advaxis, Inc.",INDUSTRY
+648,"Sumitomo Pharma America, Inc.",INDUSTRY
+649,"Jacobio Pharmaceuticals Co., Ltd.",INDUSTRY
+650,Kunming Medical University,OTHER
+651,Centre Hospitalier Universitaire de Besancon,OTHER
+652,ABX advanced biochemical compounds GmbH,INDUSTRY
+653,Alethia Biotherapeutics,INDUSTRY
+654,Zwi Berneman,OTHER
+655,BioCryst Pharmaceuticals,INDUSTRY
+656,The Miriam Hospital,OTHER
+657,Brian Hill,OTHER
+658,Philogen S.p.A.,INDUSTRY
+659,David Hsieh,OTHER
+660,Eman Basuni Ebrahim Mowad,OTHER
+661,"Jounce Therapeutics, Inc.",INDUSTRY
+662,Chul Kim,OTHER
+663,Le Bonheur Children's Hospital,OTHER
+664,"Beijing Suncadia Pharmaceuticals Co., Ltd",INDUSTRY
+665,Bart Neyns,OTHER
+666,Jordan Kharofa,OTHER
+667,Pamela Munster,OTHER
+668,"ImmunoVaccine Technologies, Inc. (IMV Inc.)",INDUSTRY
+669,"ImaginAb, Inc.",INDUSTRY
+670,Active Biotech AB,INDUSTRY
+671,"GlycoNex, Inc.",INDUSTRY
+672,Anaveon AG,INDUSTRY
+673,"Vergent Bioscience, Inc.",INDUSTRY
+674,Herbert Hurwitz,OTHER
+675,German High-Grade Non-Hodgkin's Lymphoma Study Group,OTHER
+676,Antisoma Research,INDUSTRY
+677,Repertoire Immune Medicines,INDUSTRY
+678,Sigma Tau Research Switzerland SA,INDUSTRY
+679,"American Regent, Inc.",INDUSTRY
+680,Lipomedix Pharmaceuticals Inc.,INDUSTRY
+681,Luca Szalontay,OTHER
+682,Lymphoma Study Association,OTHER
+683,Umar Farooq,OTHER
+684,Ann & Robert H Lurie Children's Hospital of Chicago,OTHER
+685,Sidney Kimmel Comprehensive Cancer Center at Thomas Jefferson University,OTHER
+686,"Jagannath, Sundar, M.D.",INDIV
+687,TTY Biopharm,INDUSTRY
+688,Lynkcell Inc.,OTHER
+689,"Mylin A. Torres, MD",OTHER
+690,Chuangzhen Chen,OTHER
+691,"Wuhan YZY Biopharma Co., Ltd.",INDUSTRY
+692,Camurus AB,INDUSTRY
+693,Australian and New Zealand Urogenital and Prostate Cancer Trials Group,OTHER
+694,Clinical Oncology Research Associates,OTHER
+695,Ahmad Tarhini,OTHER
+696,"ImmunSYS, LLC",OTHER
+697,"University of California, Davis",OTHER
+698,InnoPharmax Inc.,INDUSTRY
+699,Promontory Therapeutics Inc.,INDUSTRY
+700,Rubius Therapeutics,INDUSTRY
+701,Cadila Pharnmaceuticals,INDUSTRY
+702,University College London (UCL) Cancer Institute,OTHER
+703,BioMedicines,INDUSTRY
+704,"University Hospital, Toulouse",OTHER
+705,Prof. Dr. med. Dirk Schadendorf,OTHER
+706,Fan Ming,OTHER
+707,Shirish Gadgeel,OTHER
+708,Astellas Pharma Europe B.V.,INDUSTRY
+709,Netherlands Working Group on Immunotherapy of Oncology,OTHER
+710,Institut Claudius Regaud,OTHER
+711,"Centocor, Inc.",INDUSTRY
+712,Peplin,INDUSTRY
+713,Blaze Bioscience Inc.,INDUSTRY
+714,"Helsinn Therapeutics (U.S.), Inc",INDUSTRY
+715,Hoag Memorial Hospital Presbyterian,OTHER
+716,Beijing Boren Hospital,OTHER
+717,Clavis Pharma,INDUSTRY
+718,SecuraBio,INDUSTRY
+719,NovoCure GmbH,INDUSTRY
+720,Shirish M Gadgeel,OTHER
+721,Eisai Limited,INDUSTRY
+722,Altor BioScience,INDUSTRY
+723,JW Pharmaceutical,INDUSTRY
+724,Stemgen,INDUSTRY
+725,"University of California, San Diego",OTHER
+726,"Jinling Hospital, China",OTHER
+727,"Vincerx Pharma, Inc.",INDUSTRY
+728,"David Shonka, MD",OTHER
+729,"RemeGen Co., Ltd.",INDUSTRY
+730,National Institute of Allergy and Infectious Diseases (NIAID),NIH
+731,"Timothy Burns, MD, PHD",OTHER
+732,Soonchunhyang University Hospital,OTHER
+733,Saad A Khan,OTHER
+734,BioPheresis GmbH,INDUSTRY
+735,"Apexigen America, Inc.",INDUSTRY
+736,Mundipharma (China) Pharmaceutical Co. Ltd,INDUSTRY
+737,Navidea Biopharmaceuticals,INDUSTRY
+738,Yuhan Corporation,INDUSTRY
+739,"University of Colorado, Denver",OTHER
+740,William Sikov MD,OTHER
+741,"Nanfang Hospital, Southern Medical University",OTHER
+742,Aprea Therapeutics,INDUSTRY
+743,McGill University Health Centre/Research Institute of the McGill University Health Centre,OTHER
+744,"Sumitomo Pharma Co., Ltd.",INDUSTRY
+745,"Graceway Pharmaceuticals, LLC",INDUSTRY
+746,Central European Society for Anticancer Drug Research,OTHER
+747,University of Zurich,OTHER
+748,"Ajjai Alva, MD",OTHER
+749,Light Sciences Oncology,INDUSTRY
+750,Tavanta Therapeutics,INDUSTRY
+751,Federal University of São Paulo,OTHER
+752,Ain Shams University,OTHER
+753,Weill Medical College of Cornell University,OTHER
+754,PTC Therapeutics,INDUSTRY
+755,Susanne Arnold,OTHER
+756,"University Hospital, Tours",OTHER
+757,CBA Research,INDUSTRY
+758,California Pacific Medical Center Research Institute,OTHER
+759,Cantex Pharmaceuticals,INDUSTRY
+760,Ning Jin,OTHER
+761,Innovive Pharmaceuticals,INDUSTRY
+762,Women's Cancer Study Group GmbH,OTHER
+763,"ImmunityBio, Inc.",INDUSTRY
+764,"NantBioScience, Inc.",INDUSTRY
+765,H. Lundbeck A/S,INDUSTRY
+766,Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta,OTHER
+767,Neurocrine Biosciences,INDUSTRY
+768,"Novalar Pharmaceuticals, Inc.",INDUSTRY
+769,Universita di Verona,OTHER
+770,Hospital Universitari Vall d'Hebron Research Institute,OTHER
+771,Hospital Universitari de Bellvitge,OTHER
+772,Egalet Ltd,INDUSTRY
+773,Affiris AG,INDUSTRY
+774,"CHABiotech CO., Ltd",INDUSTRY
+775,Frequency Therapeutics,INDUSTRY
+776,The Epilepsy Research Program of the Ontario Brain Institute,OTHER
+777,"Gerald Higa, PharmD.",OTHER
+778,"University Hospital, Clermont-Ferrand",OTHER
+779,Hope Biosciences Research Foundation,INDUSTRY
+780,Pharmasoft,INDUSTRY
+781,Anthera Pharmaceuticals,INDUSTRY
+782,"Shanghai IxCell Biotechnology Co., LTD",OTHER
+783,Beijing Tiantan Hospital,OTHER
+784,Baudax Bio,INDUSTRY
+785,Bausch & Lomb Incorporated,INDUSTRY
+786,Mediti Pharma Inc.,OTHER
+787,National Eye Institute (NEI),NIH
+788,Stratejik Yenilikci Girisimler Ltd.,INDUSTRY
+789,LYSOGENE,INDUSTRY
+790,BioPartners GmbH,INDUSTRY
+791,Io Therapeutics,INDUSTRY
+792,"Ellodi Pharmaceuticals, LP",INDUSTRY
+793,"Bausch Health Americas, Inc.",INDUSTRY
+794,"PhytoTech Therapeutics, Ltd.",INDUSTRY
+795,Royan Institute,OTHER_GOV
+796,Jong Sung Kim,OTHER
+797,"Kissei Pharmaceutical Co., Ltd.",INDUSTRY
+798,"Tris Pharma, Inc.",INDUSTRY
+799,University of Pecs,OTHER
+800,"Alexza Pharmaceuticals, Inc.",UNKNOWN
+801,Kastamonu University,OTHER
+802,"DynPort Vaccine Company LLC, A GDIT Company",INDUSTRY
+803,Bial - Portela C S.A.,INDUSTRY
+804,Children's Hospitals and Clinics of Minnesota,OTHER
+805,University of Minnesota,OTHER
+806,King's College London,OTHER
+807,Nationwide Children's Hospital,OTHER
+808,Avid Radiopharmaceuticals,INDUSTRY
+809,"XenoPort, Inc.",INDUSTRY
+810,UCB Biopharma SRL,INDUSTRY
+811,Jichi Medical University,OTHER
+812,"Joseph M. Still Research Foundation, Inc.",OTHER
+813,Radboud University Medical Center,OTHER
+814,National Institute on Aging (NIA),NIH
+815,"Beijing Pins Medical Co., Ltd",INDUSTRY
+816,"NS Pharma, Inc.",INDUSTRY
+817,"Biohaven Pharmaceuticals, Inc.",INDUSTRY
+818,Neurogen Brain and Spine Institute,OTHER
+819,Novartis Vaccines,INDUSTRY
+820,ResMed,INDUSTRY
+821,"Xiamen Amoytop Biotech Co., Ltd.",INDUSTRY
+822,Vanderbilt University,OTHER
+823,Guy Hains Chiropractor,OTHER
+824,Institut Jerome Lejeune,OTHER
+825,"StemCells, Inc.",INDUSTRY
+826,Wuerzburg University Hospital,OTHER
+827,Aspireo Pharmaceuticals Limited,INDUSTRY
+828,Wyeth is now a wholly owned subsidiary of Pfizer,INDUSTRY
+829,Jiangsu Province Centers for Disease Control and Prevention,NETWORK
+830,W.L.Gore & Associates,INDUSTRY
+831,UCB PHARMA Inc. (US),INDUSTRY
+832,Chang Gung Memorial Hospital,OTHER
+833,Clayton Sleep Insititute,INDUSTRY
+834,Epirium Bio Inc.,INDUSTRY
+835,Pfizer's Upjohn has merged with Mylan to form Viatris Inc.,INDUSTRY
+836,Atridia Pty Ltd.,INDUSTRY
+837,University of South Alabama,OTHER
+838,UCB Pharma,INDUSTRY
+839,"Zogenix International Limited, Inc., a subsidiary of Zogenix, Inc.",INDUSTRY
+840,VIVUS LLC,INDUSTRY
+841,Turku University Hospital,OTHER_GOV
+842,Ferrer Internacional S.A.,INDUSTRY
+843,Theranexus,INDUSTRY
+844,Genuv Inc.,INDUSTRY
+845,Solvay Pharmaceuticals,INDUSTRY
+846,CES University,OTHER
+847,"Vallon Pharmaceuticals, Inc.",INDUSTRY
+848,Gillette Children's Specialty Healthcare,OTHER
+849,UCB Biopharma S.P.R.L.,INDUSTRY
+850,University of Jordan,OTHER
+851,University of Calgary,OTHER
+852,University of Rochester,OTHER
+853,Nxera Pharma UK Limited,INDUSTRY
+854,RWTH Aachen University,OTHER
+855,Hillel Grossman,OTHER
+856,University of New Mexico,OTHER
+857,Société des Produits Nestlé (SPN),INDUSTRY
+858,Jaseng Hospital of Korean Medicine,OTHER
+859,Population Health Research Institute,OTHER
+860,Mclean Hospital,OTHER
+861,"Xuanwu Hospital, Beijing",OTHER
+862,Danish Pain Research Center,OTHER
+863,Amarin Pharma Inc.,INDUSTRY
+864,"Jeff Burns, MD",OTHER
+865,Reha Rheinfelden,OTHER
+866,University of Melbourne,OTHER
+867,IMMUNOe Research Centers,INDUSTRY
+868,"Sarepta Therapeutics, Inc.",INDUSTRY
+869,Grünenthal GmbH,INDUSTRY
+870,Mahidol University,OTHER
+871,"Southern California Desert Retina Consultants, MC",OTHER
+872,"Institute of Medical Biology, Chinese Academy of Medical Sciences",OTHER
+873,Anglia Ruskin University,OTHER
+874,East Carolina University,OTHER
+875,Enterin Inc.,INDUSTRY
+876,Lamar University,OTHER
+877,"Charite University, Berlin, Germany",OTHER
+878,"Taisho Pharmaceutical Co., Ltd.",INDUSTRY
+879,Soroka University Medical Center,OTHER
+880,Woolcock Institute of Medical Research,OTHER
+881,Allergan,INDUSTRY
+882,NeurAxon Inc.,INDUSTRY
+883,Trillium Therapeutics Inc.,INDUSTRY
+884,Biotie Therapies Inc.,INDUSTRY
+885,Shionogi,INDUSTRY
+886,University of Medicine and Dentistry of New Jersey,OTHER
+887,UCB BIOSCIENCES GmbH,INDUSTRY
+888,AO GENERIUM,INDUSTRY
+889,"OPKO Health, Inc.",INDUSTRY
+890,University of South Carolina,OTHER
+891,"International Centre for Diarrhoeal Disease Research, Bangladesh",OTHER
+892,Cairo University,OTHER
+893,ThromboGenics,INDUSTRY
+894,"ABLi Therapeutics, Inc.",INDUSTRY
+895,"Otonomy, Inc.",INDUSTRY
+896,University of Kansas,OTHER
+897,Jaeb Center for Health Research,OTHER
+898,"Alder Biopharmaceuticals, Inc.",INDUSTRY
+899,"Filana Therapeutics, Inc.",INDUSTRY
+900,Universidade Estadual de Ponta Grossa,OTHER
+901,"Adverum Biotechnologies, Inc.",INDUSTRY
+902,Danish Headache Center,OTHER
+903,Natural Origins,INDUSTRY
+904,Ithaca College,OTHER
+905,Daewoong Pharmaceutical Co. LTD.,INDUSTRY
+906,Bioprojet,OTHER
+907,IntraBio Inc,INDUSTRY
+908,"aTyr Pharma, Inc.",INDUSTRY
+909,Johns Hopkins Bloomberg School of Public Health,OTHER
+910,"University Hospital, Strasbourg, France",OTHER
+911,Montefiore Medical Center,OTHER
+912,Aeglea Biotherapeutics,INDUSTRY
+913,Coloplast A/S,INDUSTRY
+914,Queen's University,OTHER
+915,"SK Life Science, Inc.",INDUSTRY
+916,Alnylam Pharmaceuticals,INDUSTRY
+917,Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University,OTHER
+918,"University of Massachusetts, Amherst",OTHER
+919,Kafrelsheikh University,OTHER
+920,University of Sydney,OTHER
+921,Nicholas Ah Mew,OTHER
+922,"Larimar Therapeutics, Inc.",INDUSTRY
+923,Marilyn MacKay-Lyons,OTHER
+924,South Glasgow University Hospitals NHS Trust,OTHER
+925,Lundbeck LLC,INDUSTRY
+926,Fondation Ophtalmologique Adolphe de Rothschild,NETWORK
+927,Neurim Pharmaceuticals Ltd.,INDUSTRY
+928,"Institut National de la Santé Et de la Recherche Médicale, France",OTHER_GOV
+929,Tetra Discovery Partners,INDUSTRY
+930,"Impax Laboratories, LLC",INDUSTRY
+931,"UCB BIOSCIENCES, Inc.",INDUSTRY
+932,Hospital de Clinicas de Porto Alegre,OTHER
+933,"NeuroVia, Inc.",INDUSTRY
+934,Boston Children's Hospital,OTHER
+935,Tanabe Pharma Corporation,INDUSTRY
+936,University of Magdeburg,OTHER
+937,Eunice Kennedy Shriver National Institute of Child Health and Human Development (NICHD),NIH
+938,Hospices Civils de Lyon,OTHER
+939,Trevena Inc.,INDUSTRY
+940,Hadassah Medical Organization,OTHER
+941,"Hisamitsu Pharmaceutical Co., Inc.",INDUSTRY
+942,NeurogesX,INDUSTRY
+943,University of Michigan,OTHER
+944,Wageningen University,OTHER
+945,"Human Genome Sciences Inc., a GSK Company",INDUSTRY
+946,Tan Tock Seng Hospital,OTHER
+947,International Stemcell Services Limited,INDUSTRY
+948,Valexfarm,INDUSTRY
+949,Rapid Medical,INDUSTRY
+950,Canadian Forces Health Services Centre Ottawa,OTHER
+951,University of Aarhus,OTHER
+952,Children's Hospital of Michigan,OTHER
+953,Abbott Medical Devices,INDUSTRY
+954,BioXcel Therapeutics Inc,INDUSTRY
+955,"Merit E. Cudkowicz, MD",OTHER
+956,Kenneth Hargreaves,OTHER
+957,Levicept,INDUSTRY
+958,"Neuraltus Pharmaceuticals, Inc.",INDUSTRY
+959,Dr. Frank Behrens,OTHER
+960,Craig Hospital,OTHER
+961,"Arafarma Group, S.A.",INDUSTRY
+962,"Dongzhimen Hospital, Beijing",OTHER
+963,Subhajit Chakravorty,FED
+964,Brigham and Women's Hospital,OTHER
+965,"Joanne Kurtzberg, MD",OTHER
+966,Brasilia University Hospital,OTHER
+967,House Research Institute,OTHER
+968,"CinDome Pharma, Inc.",INDUSTRY
+969,National Institute of Mental Health (NIMH),NIH
+970,BUZZZ Pharmaceuticals Limited,INDUSTRY
+971,Depomed,INDUSTRY
+972,Luye Pharma Group Ltd.,INDUSTRY
+973,Aquestive Therapeutics,INDUSTRY
+974,"ISS, Inc.",INDUSTRY
+975,"Olivia Cardenas-Trowers, M.D.",OTHER
+976,"Macquarie University, Australia",OTHER
+977,Dr. Noah Biotech Inc.,INDUSTRY
+978,National Institute of Neurological Disorders and Stroke (NINDS),NIH
+979,University of Manitoba,OTHER
+980,Peking University Third Hospital,OTHER
+981,"Sanofi Pasteur, a Sanofi Company",INDUSTRY
+982,Korea University,OTHER
+983,Sargodha Medical College,OTHER
+984,Medical University of Vienna,OTHER
+985,Annovis Bio Inc.,INDUSTRY
+986,Kadimastem,INDUSTRY
+987,NeuroHealing Pharmaceuticals Inc.,INDUSTRY
+988,Cellaion SA,INDUSTRY
+989,Universitas Indonesia,OTHER
+990,Chung Shan Medical University,OTHER
+991,Abliva AB,INDUSTRY
+992,Organon and Co,INDUSTRY
+993,"Otsuka Pharmaceutical Development & Commercialization, Inc.",INDUSTRY
+994,National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS),NIH
+995,iX Biopharma Ltd.,OTHER
+996,Universidade Federal do Piauí,OTHER
+997,"ISU Abxis Co., Ltd.",INDUSTRY
+998,Marinus Pharmaceuticals,INDUSTRY
+999,Sheba Medical Center,OTHER_GOV
+1000,Baylor Research Institute,OTHER
+1001,"Pacira Pharmaceuticals, Inc",INDUSTRY
+1002,Assiut University,OTHER
+1003,RSPR Pharma AB,INDUSTRY
+1004,Puerta de Hierro University Hospital,OTHER
+1005,Carmelo Graffagnino,OTHER
+1006,BioMarin Pharmaceutical,INDUSTRY
+1007,London Health Sciences Centre Research Institute OR Lawson Research Institute of St. Joseph's,OTHER
+1008,Neuren Pharmaceuticals Limited,INDUSTRY
+1009,McMaster University,OTHER
+1010,"Mamatha Pasnoor, MD",OTHER
+1011,"Lumosa Therapeutics Co., Ltd.",INDUSTRY
+1012,University of Exeter,OTHER
+1013,University of Missouri-Columbia,OTHER
+1014,State University of New York at Buffalo,OTHER
+1015,University Hospital Erlangen,OTHER
+1016,Hospital General Universitario Gregorio Marañon,OTHER
+1017,Texas Christian University,OTHER
+1018,Healthpoint,INDUSTRY
+1019,"US Biotest, Inc.",INDUSTRY
+1020,"Tonix Pharmaceuticals, Inc.",INDUSTRY
+1021,Forest Laboratories,INDUSTRY
+1022,University College London Hospitals,OTHER
+1023,Université de Sherbrooke,OTHER
+1024,"Wave Life Sciences USA, Inc.",INDUSTRY
+1025,Emalex Biosciences Inc.,INDUSTRY
+1026,Hartford Hospital,OTHER
+1027,Denali Therapeutics Inc.,INDUSTRY
+1028,Centers for Disease Control and Prevention,FED
+1029,Azienda Sanitaria-Universitaria Integrata di Udine,OTHER
+1030,Royal Adelaide Hospital,OTHER
+1031,Avanir Pharmaceuticals,INDUSTRY
+1032,Altus Pharmaceuticals,INDUSTRY
+1033,Penn State University,OTHER
+1034,Alzheon Inc.,INDUSTRY
+1035,Tianjin Medical University General Hospital,OTHER
+1036,Centre Hospitalier Universitaire Vaudois,OTHER
+1037,NuPathe Inc.,INDUSTRY
+1038,MeiraGTx UK II Ltd,INDUSTRY
+1039,Glenmark Pharmaceuticals Ltd. India,INDUSTRY
+1040,Mandos LLC,INDUSTRY
+1041,"Instituto Grifols, S.A.",INDUSTRY
+1042,"Jonathann Kuo, MD",OTHER
+1043,EIP Pharma Inc,INDUSTRY
+1044,Sio Gene Therapies,INDUSTRY
+1045,Istituto Giannina Gaslini,OTHER
+1046,"University of Dublin, Trinity College",OTHER
+1047,Cliniques universitaires Saint-Luc- Université Catholique de Louvain,OTHER
+1048,Peking Union Medical College Hospital,OTHER
+1049,"Lisata Therapeutics, Inc.",INDUSTRY
+1050,Rashmi Mueller,OTHER
+1051,Clene Nanomedicine,INDUSTRY
+1052,Beersheva Mental Health Center,OTHER_GOV
+1053,Monument Therapeutics Limited,INDUSTRY
+1054,Tehran University of Medical Sciences,OTHER
+1055,CD Pharma India Pvt. Ltd.,INDUSTRY
+1056,UCB Japan Co. Ltd.,INDUSTRY
+1057,"University of California, Los Angeles",OTHER
+1058,"DiscGenics, Inc.",INDUSTRY
+1059,Germans Trias i Pujol Hospital,OTHER
+1060,Ascendis Pharma Endocrinology Division A/S,INDUSTRY
+1061,Karolinska Institutet,OTHER
+1062,MODAG GmbH,INDUSTRY
+1063,"Taiho Pharmaceutical Co., Ltd.",INDUSTRY
+1064,Auris Medical AG,INDUSTRY
+1065,"Orion Corporation, Orion Pharma",INDUSTRY
+1066,Aposense Ltd.,INDUSTRY
+1067,Chafic Karam,OTHER
+1068,Texas Heart Institute,OTHER
+1069,National Human Genome Research Institute (NHGRI),NIH
+1070,Texas Children's Cancer Center,OTHER
+1071,Shaare Zedek Medical Center,OTHER
+1072,Pharma Two B Ltd.,INDUSTRY
+1073,"Polaryx Therapeutics, Inc.",INDUSTRY
+1074,Apnimed,INDUSTRY
+1075,Boston Scientific Corporation,INDUSTRY
+1076,Amicus Therapeutics,INDUSTRY
+1077,"Wen Liu, Ph.D.",OTHER
+1078,Istanbul University,OTHER
+1079,Cooperative International Neuromuscular Research Group,NETWORK
+1080,"Dart NeuroScience, LLC",INDUSTRY
+1081,Tianjin Huanhu Hospital,OTHER
+1082,San Diego State University,OTHER
+1083,"David Chi, MD",OTHER
+1084,Fulcrum Therapeutics,INDUSTRY
+1085,"Kala Pharmaceuticals, Inc.",INDUSTRY
+1086,"Janssen Scientific Affairs, LLC",INDUSTRY
+1087,Ullevaal University Hospital,OTHER
+1088,Evotec Neurosciences GmbH,INDUSTRY
+1089,Reva Basho,OTHER
+1090,Materia Medica Holding,INDUSTRY
+1091,Forschungsinstitut für Balneologie und Kurortwissenschaft Bad Elster,OTHER_GOV
+1092,Center for Medicinal Cannabis Research,OTHER
+1093,James J. Peters Veterans Affairs Medical Center,FED
+1094,Chelsea Therapeutics,INDUSTRY
+1095,University of Glasgow,OTHER
+1096,Seoul National University Bundang Hospital,OTHER
+1097,"Second Affiliated Hospital, Zhejiang University, School of Medicine",OTHER
+1098,"LUCINDA BATEMAN, MD",OTHER
+1099,National Institute of Dental and Craniofacial Research (NIDCR),NIH
+1100,Purdue Pharma LP,INDUSTRY
+1101,Biohaven Therapeutics Ltd.,INDUSTRY
+1102,Centrexion Therapeutics,INDUSTRY
+1103,Rapport Therapeutics Inc.,INDUSTRY
+1104,Institute for Neurodegenerative Disorders,OTHER
+1105,Fidec Corporation,OTHER
+1106,Shahid Beheshti University of Medical Sciences,OTHER
+1107,Vertex Pharmaceuticals Incorporated,INDUSTRY
+1108,Chonbuk National University,OTHER
+1109,"University of Maryland, College Park",OTHER
+1110,Tocagen Inc.,INDUSTRY
+1111,Meander Medical Center,OTHER
+1112,Aarhus University Hospital,OTHER
+1113,Fundacion para la Investigacion Biomedica del Hospital Universitario Ramon y Cajal,OTHER
+1114,"St Joseph University, Beirut, Lebanon",OTHER
+1115,Ageless Regenerative Institute,INDUSTRY
+1116,"Mirum Pharmaceuticals, Inc.",INDUSTRY
+1117,"Radius Pharmaceuticals, Inc.",INDUSTRY
+1118,"TrueBinding, Inc.",INDUSTRY
+1119,LYZZ Alpha Holding Ltd,INDUSTRY
+1120,Pilar Jimenez Quevedo,OTHER
+1121,"Alexion Pharmaceuticals, Inc.",INDUSTRY
+1122,"Peloton Therapeutics, Inc., a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",INDUSTRY
+1123,Eastern Virginia Medical School,OTHER
+1124,"Cubist Pharmaceuticals LLC, a subsidiary of Merck & Co., Inc. (Rahway, New Jersey USA)",INDUSTRY
+1125,ZARS Pharma Inc.,INDUSTRY
+1126,Prof. Elizabeth Miller,OTHER_GOV
+1127,"Alkahest, Inc.",INDUSTRY
+1128,Nobelpharma,INDUSTRY
+1129,AC Immune SA,INDUSTRY
+1130,Federal University of Minas Gerais,OTHER
+1131,Norwegian University of Science and Technology,OTHER
+1132,University of Edinburgh,OTHER
+1133,Woolsey Pharmaceuticals,INDUSTRY
+1134,Hunter Holmes Mcguire Veteran Affairs Medical Center,FED
+1135,National Center for Complementary and Integrative Health (NCCIH),NIH
+1136,Cyto Therapeutics Pty Limited,INDUSTRY
+1137,ZevraDenmark,INDUSTRY
+1138,Dr. Paul Lyons,OTHER
+1139,Stony Brook University,OTHER
+1140,University of Ioannina,OTHER
+1141,"University of North Carolina, Chapel Hill",OTHER
+1142,"Heinrich-Heine University, Duesseldorf",OTHER
+1143,Zambon SpA,INDUSTRY
+1144,"McMorland, Gordon, D.C.",INDIV
+1145,Sarcoma Alliance for Research through Collaboration,OTHER
+1146,Williams LifeSkills,INDUSTRY
+1147,Katy Peters,OTHER
+1148,"AZTherapies, Inc.",INDUSTRY
+1149,Three Gorges Hospital of Chongqing University,OTHER
+1150,"Ortho-McNeil Janssen Scientific Affairs, LLC",INDUSTRY
+1151,Neuralstem Inc.,INDUSTRY
+1152,Clarity Pharmaceuticals Ltd,INDUSTRY
+1153,The Medicines Company,INDUSTRY
+1154,Indena S.p.A,INDUSTRY
+1155,Molecular NeuroImaging,OTHER
+1156,Idorsia Pharmaceuticals Ltd.,INDUSTRY
+1157,University of Athens,OTHER
+1158,Lundquist Institute for Biomedical Innovation at Harbor-UCLA Medical Center,OTHER
+1159,"Helixmith Co., Ltd.",INDUSTRY
+1160,New York State Psychiatric Institute,OTHER
+1161,Hansa Biopharma AB,INDUSTRY
+1162,Catherine R. Olinger,OTHER
+1163,Fisher and Paykel Healthcare,INDUSTRY
+1164,George Washington University,OTHER
+1165,NeuroSense Therapeutics Ltd.,INDUSTRY
+1166,"HanAll BioPharma Co., Ltd.",INDUSTRY
+1167,"Phoenix Neurological Associates, LTD",OTHER
+1168,"Sylentis, S.A.",INDUSTRY
+1169,Shire,INDUSTRY
+1170,Rabin Medical Center,OTHER
+1171,Alberto Esquenazi,OTHER
+1172,Monopar Therapeutics,INDUSTRY
+1173,SOFAR S.p.A.,INDUSTRY
+1174,Parc de Salut Mar,OTHER
+1175,"Jeffrey J. Walline, OD PhD",OTHER
+1176,ViiV Healthcare,INDUSTRY
+1177,Lady Hardinge Medical College,OTHER_GOV
+1178,Alector Inc.,INDUSTRY
+1179,Novo Nordisk A/S,INDUSTRY
+1180,"Alkermes, Inc.",INDUSTRY
+1181,Hasanuddin University,OTHER
+1182,LG Chem,INDUSTRY
+1183,Vinmec Research Institute of Stem Cell and Gene Technology,OTHER
+1184,Tiziana Life Sciences LTD,INDUSTRY
+1185,"Ambrilia Biopharma, Inc.",INDUSTRY
+1186,Xenon Pharmaceuticals Inc.,INDUSTRY
+1187,"Centre Hospitalier Universitaire, Amiens",OTHER
+1188,Oregon Health and Science University,OTHER
+1189,Talaris Therapeutics Inc.,INDUSTRY
+1190,Kyntra Bio,INDUSTRY
+1191,"AbbVie (prior sponsor, Abbott)",INDUSTRY
+1192,ApoPharma,INDUSTRY
+1193,Green Cross Corporation,INDUSTRY
+1194,Regenacy Pharmaceuticals LLC,INDUSTRY
+1195,University at Buffalo,OTHER
+1196,The Methodist Hospital Research Institute,OTHER
+1197,Universidade Federal de Sergipe,OTHER
+1198,"Andrew B Lassman, MD",OTHER
+1199,"Iroko Pharmaceuticals, LLC",INDUSTRY
+1200,"Health Sciences Centre, Winnipeg, Manitoba",OTHER
+1201,Moleac Pte Ltd.,INDUSTRY
+1202,Alcon Research,INDUSTRY
+1203,Genetix Biotherapeutics Inc.,INDUSTRY
+1204,"Adamas Pharmaceuticals, Inc.",INDUSTRY
+1205,Kodiak Sciences Inc,INDUSTRY
+1206,Constantinos Hadjipanayis,OTHER
+1207,"University Hospital, Rouen",OTHER
+1208,"Amneal Pharmaceuticals, LLC",INDUSTRY
+1209,University Malaysia Sarawak,OTHER
+1210,Creative Peptides Sweden Inc.,INDUSTRY
+1211,"The University of Texas Health Science Center, Houston",OTHER
+1212,Kamuzu University of Health Sciences,OTHER
+1213,Neurop Inc.,INDUSTRY
+1214,"Aucta Pharmaceuticals, Inc",INDUSTRY
+1215,Fondazione Telethon,OTHER
+1216,Assistance Publique Hopitaux De Marseille,OTHER
+1217,Hanyang University Seoul Hospital,OTHER
+1218,"Janssen Pharmaceutica N.V., Belgium",INDUSTRY
+1219,"Rutgers, The State University of New Jersey",OTHER
+1220,University Medical Center Goettingen,OTHER
+1221,"Seaside Therapeutics, Inc.",INDUSTRY
+1222,Universitätsklinikum Hamburg-Eppendorf,OTHER
+1223,Prothena Biosciences Ltd.,INDUSTRY
+1224,"Harmony Biosciences Management, Inc.",INDUSTRY
+1225,"Flex Pharma, Inc.",INDUSTRY
+1226,Zhengzhou University,OTHER
+1227,"Swiss Paraplegic Research, Nottwil",NETWORK
+1228,Woodinville Psychiatric Associates,OTHER
+1229,Oslo Metropolitan University,OTHER
+1230,CanSino Biologics Inc.,INDUSTRY
+1231,Incannex Healthcare Ltd,INDUSTRY
+1232,"Richard Bedlack, M.D., Ph.D.",OTHER
+1233,Lundbeck Japan K. K.,INDUSTRY
+1234,Cognition Therapeutics,INDUSTRY
+1235,Immedica Pharma AB,INDUSTRY
+1236,"James P. Rathmell, MD",OTHER
+1237,ACADIA Pharmaceuticals Inc.,INDUSTRY
+1238,Rennes University Hospital,OTHER
+1239,Chiang Mai University,OTHER
+1240,University of Versailles,OTHER
+1241,Guangdong Provincial People's Hospital,OTHER
+1242,David Levinthal,OTHER
+1243,Hospital Clinic of Barcelona,OTHER
+1244,"Changchun GeneScience Pharmaceutical Co., Ltd.",INDUSTRY
+1245,El Instituto Nacional de Neurologia y Neurocirugia Manuel Velasco Suarez,OTHER
+1246,West China Second University Hospital,OTHER
+1247,University of Oslo,OTHER
+1248,"Catalyst Pharmaceuticals, Inc.",INDUSTRY
+1249,Crinetics Pharmaceuticals Inc.,INDUSTRY
+1250,Centre Hospitalier Universitaire de Nīmes,OTHER
+1251,"Remedy Pharmaceuticals, Inc.",INDUSTRY
+1252,KGK Science Inc.,INDUSTRY
+1253,NeuroDerm Ltd.,INDUSTRY
+1254,Kevin Boehnke,OTHER
+1255,The University of Queensland,OTHER
+1256,Michael Cotten,OTHER
+1257,"Microvention-Terumo, Inc.",INDUSTRY
+1258,"Atom Therapeutics Co., Ltd",INDUSTRY
+1259,Pharnext S.C.A.,OTHER
+1260,Hospital Central Sur de Pemex,OTHER
+1261,Seoul St. Mary's Hospital,OTHER
+1262,"Retina Specialists, PC",OTHER
+1263,Desitin Arzneimittel GmbH,INDUSTRY
+1264,"University Hospital, Gentofte, Copenhagen",OTHER
+1265,Mereo BioPharma,INDUSTRY
+1266,Restorbio Inc.,INDUSTRY
+1267,Seattle Institute for Biomedical and Clinical Research,OTHER
+1268,The University of Western Australia,OTHER
+1269,Philipps University Marburg,OTHER
+1270,"Kine Sciences Co., Ltd.",INDUSTRY
+1271,Ache Laboratorios Farmaceuticos S.A.,INDUSTRY
+1272,CSL Behring,INDUSTRY
+1273,Universidad Autonoma de San Luis Potosí,OTHER
+1274,Centre hospitalier de l'Université de Montréal (CHUM),OTHER
+1275,Phoenix Children's Hospital,OTHER
+1276,Avigen,INDUSTRY
+1277,"Cerevel Therapeutics, LLC",INDUSTRY
+1278,"Losordo, Douglas, M.D.",INDIV
+1279,University of Hawaii,OTHER
+1280,Medispec,INDUSTRY
+1281,Universität des Saarlandes,OTHER
+1282,Centre for Addiction and Mental Health,OTHER
+1283,Reistone Biopharma Company Limited,INDUSTRY
+1284,"Respicardia, Inc.",INDUSTRY
+1285,Sutter Health,OTHER
+1286,Winston Laboratories,INDUSTRY
+1287,"University of Turin, Italy",OTHER
+1288,Tisento Therapeutics,INDUSTRY
+1289,South China Center For Innovative Pharmaceuticals,OTHER
+1290,Posit Science Corporation,INDUSTRY
+1291,Serum Institute of India Pvt. Ltd.,INDUSTRY
+1292,"Avidity Biosciences, Inc.",INDUSTRY
+1293,NX Development Corp,INDUSTRY
+1294,Oslo University Hospital,OTHER
+1295,"Soleno Therapeutics, Inc.",INDUSTRY
+1296,"Shanghai Haiyan Pharmaceutical Technology Co., Ltd.",INDUSTRY
+1297,"The George Institute for Global Health, China",OTHER
+1298,Erasmus Medical Center,OTHER
+1299,Tengion,INDUSTRY
+1300,Mansoura University,OTHER
+1301,Isfahan University of Medical Sciences,OTHER
+1302,"ZZ Biotech, LLC",INDUSTRY
+1303,Spherium Biomed,INDUSTRY
+1304,Sandoz,INDUSTRY
+1305,National Institute of Nursing Research (NINR),NIH
+1306,"Eidos Therapeutics, a BridgeBio company",INDUSTRY
+1307,Baxalta now part of Shire,INDUSTRY
+1308,Hope Pharmaceuticals,INDUSTRY
+1309,Queen Mary University of London,OTHER
+1310,Universidade Federal de Pernambuco,OTHER
+1311,Massachusetts Eye and Ear Infirmary,OTHER
+1312,Centre Hospitalier Henri Laborit,OTHER
+1313,Theravance Biopharma,INDUSTRY
+1314,KAI Pharmaceuticals,INDUSTRY
+1315,Pulse Therapeutics,INDUSTRY
+1316,"University of California, Irvine",OTHER
+1317,"Motus Therapeutics, Inc.",INDUSTRY
+1318,Cardiox Corporation,INDUSTRY
+1319,Justin Fraser,OTHER
+1320,Barrett Cancer Center,OTHER
+1321,Christina Kruuse,OTHER
+1322,"Clinica Universidad de Navarra, Universidad de Navarra",OTHER
+1323,"Barry Miskin, MD",OTHER
+1324,Neurotec Pharma,INDUSTRY
+1325,Edge Therapeutics Inc,INDUSTRY
+1326,gicare Pharma Inc.,INDUSTRY
+1327,Karen D. Wright MD,OTHER
+1328,Brock University,OTHER
+1329,Centre Hospitalier Universitaire Saint Pierre,OTHER
+1330,Atara Biotherapeutics,INDUSTRY
+1331,University of Virginia,OTHER
+1332,University of Illinois at Urbana-Champaign,OTHER
+1333,Minia University,OTHER
+1334,"Ambrx, Inc.",INDUSTRY
+1335,"Toray Industries, Inc",INDUSTRY
+1336,Chadi A. Calarge,OTHER
+1337,"RVL Pharmaceuticals, Inc.",INDUSTRY
+1338,Xigen SA,INDUSTRY
+1339,"Alzeca Biosciences, Inc.",INDUSTRY
+1340,Ovid Therapeutics Inc.,INDUSTRY
+1341,"InfaCare Pharmaceuticals Corporation, a Mallinckrodt Company",INDUSTRY
+1342,"University Hospital, Bordeaux",OTHER
+1343,"Angel Chamorro, MD",OTHER
+1344,"Changzhou Qianhong Bio-pharma Co., Ltd.",INDUSTRY
+1345,Nordmark Arzneimittel GmbH & Co. KG,INDUSTRY
+1346,West-Ward Pharmaceutical,INDUSTRY
+1347,Vanderbilt University Medical Center,OTHER
+1348,MCM Vaccines B.V.,INDUSTRY
+1349,German Center for Neurodegenerative Diseases (DZNE),OTHER
+1350,RDD Pharma Ltd,INDUSTRY
+1351,John Villano,OTHER
+1352,Food and Drug Administration (FDA),FED
+1353,"NFlection Therapeutics, Inc.",INDUSTRY
+1354,The Affiliated Hospital of Xuzhou Medical University,OTHER
+1355,Helsinn Healthcare SA,INDUSTRY
+1356,Glasgow Royal Infirmary,OTHER
+1357,"Guido A. Davidzon, MD, SM",OTHER
+1358,Centre Hospitalier Universitaire de la Réunion,OTHER
+1359,Alejandra Guillermina Miranda Diaz,OTHER
+1360,"TG Therapeutics, Inc.",INDUSTRY
+1361,Guy's and St Thomas' NHS Foundation Trust,OTHER
+1362,Instituto de Investigación Sanitaria Aragón,OTHER
+1363,Michael Levy,OTHER
+1364,Lumy Sawaki,OTHER
+1365,"Sinovac Biotech Co., Ltd",INDUSTRY
+1366,Linkoeping University,OTHER_GOV
+1367,"St George Hospital, Australia",OTHER
+1368,"Evergreen Therapeutics, Inc.",INDUSTRY
+1369,Toronto Rehabilitation Institute,OTHER
+1370,"Soul, Janet , M.D.",INDIV
+1371,Monarch Medical Research,OTHER
+1372,Andres J. M. Ferreri,OTHER
+1373,Metabolic Technologies Inc.,INDUSTRY
+1374,Mya Schiess,OTHER
+1375,Stayble Therapeutics,INDUSTRY
+1376,DARA Therapeutics,INDUSTRY
+1377,Institut d'Anesthesiologie des Alpes Maritimes,OTHER
+1378,"Axsome Therapeutics, Inc.",INDUSTRY
+1379,DNage B.V.,INDUSTRY
+1380,Dr. B. Catharine. Craven,OTHER
+1381,"National Institute of Neurology and Neurosurgery, Mexico",OTHER
+1382,Tisch Multiple Sclerosis Research Center of New York,OTHER
+1383,Friedemann Paul,OTHER
+1384,U.S. Army Medical Research and Development Command,FED
+1385,"David Peereboom, MD",OTHER
+1386,Banner Health,OTHER
+1387,"Medical Corps, Israel Defense Force",OTHER
+1388,Ralitza Gavrilova,OTHER
+1389,"SanBio, Inc.",INDUSTRY
+1390,Sangamo Therapeutics,INDUSTRY
+1391,Providence Health & Services,OTHER
+1392,PrecisionBiotics Group Ltd.,INDUSTRY
+1393,St Stephens Aids Trust,OTHER
+1394,Innate Immunotherapeutics,INDUSTRY
+1395,General Hospital of Shenyang Military Region,OTHER
+1396,"Bennett, Robert, M.D.",INDIV
+1397,University of Sao Paulo General Hospital,OTHER
+1398,Laval University,OTHER
+1399,NLS Pharmaceutics,INDUSTRY
+1400,Scuola Superiore di Studi Universitari e di Perfezionamento Sant'Anna,OTHER
+1401,"Angde Biotech Pharmaceutical Co., Ltd.",INDUSTRY
+1402,The George Institute,OTHER
+1403,The Foundation for Orthopaedics and Regenerative Medicine,OTHER
+1404,Andrew Krystal,OTHER
+1405,"Haisco Pharmaceutical Group Co., Ltd.",INDUSTRY
+1406,St. Olavs Hospital,OTHER
+1407,Mark Hallett,NIH
+1408,Masaryk University,OTHER
+1409,Colorado State University,OTHER
+1410,Adrian Lacy,OTHER
+1411,Inna I. Kovalenko,OTHER_GOV
+1412,Karolinska University Hospital,OTHER
+1413,Celon Pharma SA,INDUSTRY
+1414,eyeDNA Therapeutics,INDUSTRY
+1415,Antonios Likourezos,OTHER
+1416,Centre Hospitalier Régional de la Citadelle,OTHER
+1417,Jordanian Royal Medical Services,OTHER
+1418,Damascus University,OTHER
+1419,Hubei Hospital of Traditional Chinese Medicine,OTHER
+1420,"Magenta Therapeutics, Inc.",INDUSTRY
+1421,"National Pediatric Neuroinflammation Organization, Inc.",OTHER
+1422,"Texas Tech University Health Sciences Center, El Paso",OTHER
+1423,Seattle Children's Hospital,OTHER
+1424,Martin-Luther-Universität Halle-Wittenberg,OTHER
+1425,Bioblast Pharma Ltd.,INDUSTRY
+1426,"Boryung Pharmaceutical Co., Ltd",INDUSTRY
+1427,"Engage Therapeutics, Inc.",INDUSTRY
+1428,"University Hospital, Bonn",OTHER
+1429,aptaTargets S.L.,INDUSTRY
+1430,Lee Schwamm,OTHER
+1431,mads u werner,OTHER
+1432,Bioness Inc,INDUSTRY
+1433,Deakin University,OTHER
+1434,"Avacen, Inc.",INDUSTRY
+1435,"Kyowa Kirin, Inc.",INDUSTRY
+1436,Prof. Dr. Stefan Lorenzl,OTHER
+1437,Sequential Medicine Ltd,INDUSTRY
+1438,david andrews,OTHER
+1439,"Alpha Biopharma (Jiangsu) Co., Ltd.",INDUSTRY
+1440,University of Isfahan,OTHER
+1441,"Quigley Pharma, Inc.",INDUSTRY
+1442,Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA),OTHER
+1443,Peter Siesjö,OTHER
+1444,Merz Pharmaceuticals GmbH,INDUSTRY
+1445,"Cellatoz Therapeutics, Inc",INDUSTRY
+1446,MedDay Pharmaceuticals SA,INDUSTRY
+1447,San Antonio Military Medical Center,FED
+1448,"NEMA Research, Inc.",INDUSTRY
+1449,Johns Hopkins All Children's Hospital,OTHER
+1450,FDA Office of Orphan Products Development,FED
+1451,Xijing Hospital,OTHER
+1452,"Minoryx Therapeutics, S.L.",INDUSTRY
+1453,Prince Sattam Bin Abdulaziz University,OTHER
+1454,Alzinova AB,INDUSTRY
+1455,"Teachers College, Columbia University",OTHER
+1456,"Christian Medical College and Hospital, Ludhiana, India",OTHER
+1457,Amydis Inc.,INDUSTRY
+1458,Araclon Biotech S.L.,INDUSTRY
+1459,"Örebro University, Sweden",OTHER
+1460,Aldagen,INDUSTRY
+1461,VA Greater Los Angeles Healthcare System,FED
+1462,"Immunwork, Inc.",INDUSTRY
+1463,Gdansk University of Physical Education and Sport,OTHER
+1464,University of Nove de Julho,OTHER
+1465,Janelle Vaughns,OTHER
+1466,"Katy Peters, MD, PhD",OTHER
+1467,Santhera Pharmaceuticals,INDUSTRY
+1468,"FemmePharma Global Healthcare, Inc.",INDUSTRY
+1469,Jae Seung Kim,OTHER
+1470,Universidad Rey Juan Carlos,OTHER
+1471,Sohag University,OTHER
+1472,The Hospital for Sick Children,OTHER
+1473,Anavex Life Sciences Corp.,INDUSTRY
+1474,Pediatric Brain Tumor Consortium,NETWORK
+1475,Kaohsiung Medical University Chung-Ho Memorial Hospital,OTHER
+1476,Konstantin V. Slavin,OTHER
+1477,"Supergene, LLC",INDUSTRY
+1478,Zosano Pharma Corporation,INDUSTRY
+1479,"Kadmon Corporation, LLC",INDUSTRY
+1480,Ochsner Health System,OTHER
+1481,Techfields Pharma Co. Ltd,INDUSTRY
+1482,Medical University of Silesia,OTHER
+1483,Valneva Austria GmbH,INDUSTRY
+1484,"Otsuka Pharmaceutical Co., Ltd.",INDUSTRY
+1485,Vanda Pharmaceuticals,INDUSTRY
+1486,Gedeon Richter Plc.,INDUSTRY
+1487,Chong Kun Dang Pharmaceutical,INDUSTRY
+1488,University Rovira i Virgili,OTHER
+1489,Singapore General Hospital,OTHER
+1490,Academic and Community Cancer Research United,OTHER
+1491,NervGen Pharma,INDUSTRY
+1492,"Southern Medical University, China",OTHER
+1493,Florida Atlantic University,OTHER
+1494,FORUM Pharmaceuticals Inc,INDUSTRY
+1495,"Hospira, now a wholly owned subsidiary of Pfizer",INDUSTRY
+1496,UCB Pharma SA,INDUSTRY
+1497,MEDA Pharma GmbH & Co. KG,INDUSTRY
+1498,Catabasis Pharmaceuticals,INDUSTRY
+1499,GeNeuro Australia PTY Ltd,INDUSTRY
+1500,University of Kansas Medical Center,OTHER
+1501,Jordan Schultz,OTHER
+1502,"Alzahra Hospital, Iran",OTHER
+1503,ObsEva SA,INDUSTRY
+1504,Sage Therapeutics,INDUSTRY
+1505,Diffusion Pharmaceuticals Inc,INDUSTRY
+1506,University of Tennessee,OTHER
+1507,Azad University of Medical Sciences,OTHER
+1508,Jules Desmeules,OTHER
+1509,"Shanghai WD Pharmaceutical Co., Ltd.",INDUSTRY
+1510,Grifols Therapeutics LLC,INDUSTRY
+1511,Exonhit,INDUSTRY
+1512,Ludwig-Maximilians - University of Munich,OTHER
+1513,Apsen Farmaceutica S.A.,INDUSTRY
+1514,Suleyman Demirel University,OTHER

@@ -1,0 +1,6 @@
+phase_id,primary_phase,phase_sort_order
+1,PHASE1,1
+2,PHASE1/PHASE2,2
+3,PHASE2,3
+4,PHASE2/PHASE3,4
+5,PHASE3,5

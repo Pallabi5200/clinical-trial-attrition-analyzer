@@ -12,16 +12,20 @@ clinical-trial-attrition-analyzer/
 ├── requirements.txt         # Python dependencies
 ├── .gitignore               # Ignores venv/, data/raw/*.json, *.db
 ├── README.md                # Project documentation & phase findings
+├── .github/
+│   └── workflows/
+│       └── ci.yml           # Phase 4: GitHub Actions CI running unittest on push
 ├── src/
 │   ├── __init__.py
 │   ├── config.py            # Shared paths, API constants, MeSH query settings
 │   ├── fetch_trials.py      # Phase 1: API v2 pagination & local JSON caching
 │   ├── qc_audit.py          # Phase 1: Data Quality (QC) audit & whyStopped analysis
 │   ├── load_db.py           # Phase 2: 3NF SQLite ETL loader & analytics SQL runner
-│   └── model_attrition.py   # Phase 3: Eligibility regex & leakage-free ML classifier
+│   ├── model_attrition.py   # Phase 3: Eligibility regex & leakage-free ML classifier
+│   └── export_powerbi.py    # Phase 4: Star-schema CSV exporter for Power BI
 ├── data/
 │   ├── raw/                 # Cached raw JSON pages (gitignored)
-│   ├── processed/           # QC audit JSON, ML metrics JSON & risk predictions CSV
+│   ├── processed/           # QC audit JSON, ML metrics JSON, predictions & powerbi/ CSVs
 │   └── clinical_trials.db   # Phase 2: 3NF SQLite database (gitignored)
 ├── sql/
 │   ├── schema.sql           # Phase 2: 3NF relational schema & indexes
@@ -30,8 +34,10 @@ clinical-trial-attrition-analyzer/
 │   ├── __init__.py
 │   ├── test_phase1.py       # Unit tests for ingestion, caching, dedup & QC audit
 │   ├── test_phase2.py       # Unit tests for 3NF schema, FK integrity & SQL analytics
-│   └── test_pipeline.py     # Unit tests for eligibility regex, leakage & ML pipeline
-└── app/                     # Phase 4: Streamlit + Plotly dashboard
+│   ├── test_pipeline.py     # Unit tests for eligibility regex, leakage & ML pipeline
+│   └── test_phase4.py       # Unit tests for Power BI star schema & risk estimator
+└── app/
+    └── dashboard.py         # Phase 4: Two-tab Streamlit + Plotly interactive app
 ```
 
 ---
@@ -164,3 +170,34 @@ python -m src.model_attrition
   3. **Therapeutic Area (`therapeutic_area`):** Oncology increases risk (`coef = +0.1041`) relative to Neurology (`coef = -0.1460`).
   4. **Operational Footprint (`country_count`, `site_count`, `has_missing_locations`):** Larger multi-center footprints reduce risk (`coef = -0.1601`), while missing/unactivated site listings strongly increase risk (`coef = +0.2053`).
 - **Artifacts Exported for Phase 4 (Streamlit & Power BI):** `data/processed/model_evaluation_summary.json` and `data/processed/trial_risk_predictions.csv`.
+
+---
+
+## Phase 4: Interactive Streamlit Dashboard, Power BI Star-Schema Exports & GitHub Actions CI (Completed)
+
+### PowerShell Run Commands (Windows 11)
+
+```powershell
+# 1. Export clean star-schema CSVs to data/processed/powerbi/
+python -m src.export_powerbi
+
+# 2. Run the full 14-test unittest suite (Phases 1–4)
+python -m unittest discover -s tests -v
+
+# 3. Launch the interactive two-tab Streamlit + Plotly dashboard
+streamlit run app/dashboard.py
+```
+
+### Phase 4 Deliverables
+1. **Two-Tab Interactive Dashboard (`app/dashboard.py`):**
+   - **Tab 1 — Recruitment Bottlenecks & Operational Trends:** Dynamic sidebar filters (Therapeutic Area, Sponsor Class, Trial Phase), executive KPI cards, and 4 interactive Plotly charts (Attrition by Phase & Area, Multi-Center Site Footprint vs. Recruitment-Stop Share, Sponsor Class Attrition, and Protocol Eligibility Complexity).
+   - **Tab 2 — Interactive Trial Termination Risk Estimator:** Users configure a pre-launch trial (therapeutic area, phase, sponsor class, planned site/country counts, inclusion/exclusion criteria counts, biomarker screening, healthy volunteers) and receive a live predicted attrition probability gauge, risk tier (`Low`/`Moderate`/`High`), plain-English operational risk drivers, and Phase 3 global permutation importance + model benchmark table.
+2. **Power BI Star-Schema Exports (`data/processed/powerbi/`):**
+   - `fact_trials.csv` (**3,508 rows**, PK: `nct_id`, FKs: `sponsor_id`, `phase_id`, `area_id`)
+   - `dim_sponsor.csv` (**1,514 rows**, PK: `sponsor_id`)
+   - `dim_phase.csv` (**5 rows**, PK: `phase_id`, includes `phase_sort_order`)
+   - `dim_therapeutic_area.csv` (**3 rows**, PK: `area_id`)
+   - `dim_location_country.csv` (**7,153 rows**, FK: `nct_id`, ready for Power BI geographic maps)
+   - `dim_model_metrics.csv` (**2 rows**, Logistic Regression vs. Random Forest KPIs)
+3. **Automated CI (`.github/workflows/ci.yml`):**
+   - Runs `python -m unittest discover -s tests -v` automatically on every `push` and `pull_request` to `main` on Python 3.12 (`ubuntu-latest`).
